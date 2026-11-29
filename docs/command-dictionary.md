@@ -73,3 +73,7 @@ New to the sequence? Read [where your Git changes go](git-step-by-step.md) for s
 ## Watch staging change one file
 
 The [five-step staging lab](../practice/staging-lab/README.md) follows one file through a first commit, two different edits, short status output, unstaging, and a complete second commit. Its state table lets you predict the result before running each command. Use it when the difference between saved, staged, and committed work is unclear.
+
+## See push and fetch separately
+
+The [offline remote lab](../practice/remote-lab/README.md) uses two working copies and one shared local repository. Watch a push leave the other working copy unchanged, then fetch and inspect before integrating. It includes a checkpoint table and requires no GitHub login or game purchase.
