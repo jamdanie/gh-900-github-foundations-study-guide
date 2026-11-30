@@ -46,6 +46,8 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 
 ## Practice and review
 
+- [Six-step correction lab: revert a committed mistake](practice/revert-lab/README.md)
+
 - [Six-step offline remote lab: push, fetch, and integrate](practice/remote-lab/README.md)
 
 - [Five-step staging lab: follow one file through Git](practice/staging-lab/README.md)
