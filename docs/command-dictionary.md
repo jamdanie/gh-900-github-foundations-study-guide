@@ -77,3 +77,7 @@ The [five-step staging lab](../practice/staging-lab/README.md) follows one file 
 ## See push and fetch separately
 
 The [offline remote lab](../practice/remote-lab/README.md) uses two working copies and one shared local repository. Watch a push leave the other working copy unchanged, then fetch and inspect before integrating. It includes a checkpoint table and requires no GitHub login or game purchase.
+
+## Correct a committed mistake
+
+The [revert lab](../practice/revert-lab/README.md) creates a baseline, deliberately commits an unsupported statement, inspects it, and reverses it with a new commit. Compare file content and commit history separately to see why restoring the text does not erase the earlier version.
