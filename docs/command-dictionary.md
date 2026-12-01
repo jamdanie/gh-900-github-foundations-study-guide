@@ -81,3 +81,7 @@ The [offline remote lab](../practice/remote-lab/README.md) uses two working copi
 ## Correct a committed mistake
 
 The [revert lab](../practice/revert-lab/README.md) creates a baseline, deliberately commits an unsupported statement, inspects it, and reverses it with a new commit. Compare file content and commit history separately to see why restoring the text does not erase the earlier version.
+
+## Pause unfinished work
+
+The [stash lab](../practice/stash-lab/README.md) compares a default stash with one that includes untracked files. Recover both notes, inspect them, and commit the result. The checkpoint table shows why applying a stash and removing its saved entry are different actions.
