@@ -4,6 +4,12 @@
 
 A useful contribution helps the project and can be small. Clear documentation, a reproducible problem report, or a focused test can give a maintainer something concrete to review.
 
+Keywords to recognize: open source, InnerSource, Marketplace, Sponsors.
+
+Learning goal: Choose a useful contribution and follow its guidance.
+
+[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+
 ## Key terms
 
 | Term | Meaning |
@@ -40,7 +46,6 @@ Describe a documentation contribution you could make without claiming you alread
 
 From the repository root, use `python scripts/quiz.py --domain community` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
 
-[Table of contents](../CONTENTS.md) · [Previous chapter](06-security-administration.md)
 
 ## Follow-up: make your contribution easy to use
 
@@ -49,3 +54,5 @@ Choose whether a reader needs an overview, detailed documentation, a snippet, or
 ## Test the decision in a new situation
 
 Open the [community decision round](../practice/decision-rounds/community.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+
+[Table of contents](../CONTENTS.md) · [Previous chapter](06-security-administration.md)
