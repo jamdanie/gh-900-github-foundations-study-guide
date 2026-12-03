@@ -49,3 +49,7 @@ If two terms seem interchangeable, explain what each changes and where the chang
 | Stash / untracked | Which unfinished files were saved? | [Pause and resume](../practice/stash-lab/README.md) |
 | Game / simulation / visual | How can I turn an observation into GitHub practice? | [Learning paths](learning-paths.md) |
 | Report / handoff | Can someone continue my task? | [Documentation workshops](../practice/workshop/README.md) |
+
+## File selection: tracked, ignored, and historical
+
+The [six-step ignore lab](../practice/ignore-lab/README.md) explains why adding a pattern does not stop tracking an existing file. Practice matching rules, keeping a local file while removing its index entry, and inspecting the historical version. Use it before publishing notes and logs from a game or lab session.
