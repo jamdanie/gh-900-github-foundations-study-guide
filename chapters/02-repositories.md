@@ -4,6 +4,12 @@
 
 A repository should help a reader understand the project, find its files, and know how to contribute. Start with the purpose of each supporting file before memorizing its name.
 
+Keywords to recognize: README, license, fork, template, CODEOWNERS.
+
+Learning goal: Find the right file before editing.
+
+[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+
 ## Key terms
 
 | Term | Meaning |
@@ -40,7 +46,6 @@ Choose the file you would read before reporting a vulnerability. Explain why ope
 
 From the repository root, use `python scripts/quiz.py --domain repositories` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
 
-[Table of contents](../CONTENTS.md) · [Previous chapter](01-git-basics.md) · [Next chapter](03-collaboration.md)
 
 ## Follow-up: what should the reader receive?
 
@@ -49,3 +54,5 @@ Compare a current README with a tagged version and release notes using [tags and
 ## Test the decision in a new situation
 
 Open the [working with repositories decision round](../practice/decision-rounds/repositories.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+
+[Table of contents](../CONTENTS.md) · [Previous chapter](01-git-basics.md) · [Next chapter](03-collaboration.md)
