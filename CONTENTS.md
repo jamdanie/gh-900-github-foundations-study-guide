@@ -1,5 +1,7 @@
 # Table of contents
 
+[Learning paths](docs/learning-paths.md) · [Chapter directory](chapters/README.md) · [Reference directory](docs/README.md) · [Lab directory](labs/README.md) · [Practice formats](practice/README.md)
+
 Read the chapters in order or jump straight to a weak topic. Each chapter introduces terms, works through a small example, and links to the existing guides and hands-on labs. This is a GH-900 guide with a chapter-based layout, not a CompTIA exam guide.
 
 The seven chapter groups follow the [official GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900), checked November 18, 2026. See the [exam map](docs/exam-map.md) for weighting and the [objective checklist](docs/exam-outline.md) for detailed coverage.
@@ -19,7 +21,6 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 | 7 | [Community and contributions](chapters/07-community.md) | [Terms](chapters/07-community.md#key-terms) · [Example](chapters/07-community.md#worked-example) · [Practice](chapters/07-community.md#practice-and-review) |
 
 ## Reference desk
-
 - [Alphabetical topic finder](docs/topic-finder.md)
 - [Git and GitHub CLI command dictionary](docs/command-dictionary.md)
 - [AI prompt and slash-command dictionary](docs/copilot-prompts.md)
@@ -45,17 +46,11 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 14. [Explain one relationship with a diagram](labs/14-explain-with-a-diagram.md)
 
 ## Practice and review
-
 - [Six-step stash lab: pause and resume unfinished notes](practice/stash-lab/README.md)
-
 - [Six-step correction lab: revert a committed mistake](practice/revert-lab/README.md)
-
 - [Six-step offline remote lab: push, fetch, and integrate](practice/remote-lab/README.md)
-
 - [Five-step staging lab: follow one file through Git](practice/staging-lab/README.md)
-
 - [Eight hands-on challenges with worked examples](practice/hands-on-challenges/README.md)
-
 - [Practice guide and quiz instructions](practice/README.md)
 - [35 multiple-choice questions with explanations](practice/questions.md)
 - [Anki deck](practice/anki.tsv) with [import instructions](practice/README.md#anki-import)
@@ -67,9 +62,7 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 The different exercise sets are separate. They are original study material, not recalled exam questions or a comprehensive mock exam.
 
 ## Visual learning and hands-on challenges
-
 - [Six visual reasoning drills with worked answers](practice/visual-drills/README.md)
-
 - [Free interactive resources and optional Steam games](docs/visual-learning-resources.md)
 - [Git history and PR review diagrams](docs/visual-git-and-github.md)
 - [Lab 11: Predict, observe, explain](labs/11-visual-git-challenge.md)
@@ -79,7 +72,6 @@ The different exercise sets are separate. They are original study material, not 
 - [Show what you actually learned](practice/learning-evidence.md)
 
 ## Troubleshooting and guided sessions
-
 - [First inspections for Git, Actions, and Projects](docs/troubleshooting-first-steps.md)
 - [Eight troubleshooting challenges with explanations](practice/troubleshooting-challenges.md)
 - [Choose a visual or hands-on learning route](practice/choose-your-learning-route.md)
@@ -87,7 +79,6 @@ The different exercise sets are separate. They are original study material, not 
 Every numbered lab now includes a result checkpoint and a starting point for investigating an unexpected outcome.
 
 ## Publishing and simulation case study
-
 - [Choose where to share your work](docs/choose-a-publishing-feature.md)
 - [Tags and release notes](docs/tags-and-release-notes.md)
 - [Lab 14: Explain one relationship with a diagram](labs/14-explain-with-a-diagram.md)
@@ -98,7 +89,6 @@ Every numbered lab now includes a result checkpoint and a starting point for inv
 ## Chapter decision rounds
 
 [Open all seven rounds](practice/decision-rounds/README.md) for 14 original questions with explanations, domain challenges, and a separate Anki deck.
-
 - [Git and GitHub basics](practice/decision-rounds/basics.md)
 - [Working with repositories](practice/decision-rounds/repositories.md)
 - [Collaboration](practice/decision-rounds/collaboration.md)
@@ -107,8 +97,8 @@ Every numbered lab now includes a result checkpoint and a starting point for inv
 - [Security and administration](practice/decision-rounds/security.md)
 - [Community](practice/decision-rounds/community.md)
 
-[Back to the main page](README.md)
-
 ## Beginner documentation workshop
 
 [Six worked exercises](practice/workshop/README.md) cover reproducible reports, task scope, clear explanations, handoffs, game-resource claims, and correction priorities.
+
+[Back to the main page](README.md)
