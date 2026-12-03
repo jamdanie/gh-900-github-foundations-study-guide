@@ -4,6 +4,12 @@
 
 Ask three separate questions: who is signing in, what they are allowed to do, and which conditions apply to a change. Account authentication, repository permissions, and merge requirements answer different questions.
 
+Keywords to recognize: 2FA, OAuth, permissions, teams, branch rules.
+
+Learning goal: Distinguish identity, access, and change requirements.
+
+[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+
 ## Key terms
 
 | Term | Meaning |
@@ -41,8 +47,9 @@ Explain why an exposed token needs to be revoked or rotated even after its visib
 
 From the repository root, use `python scripts/quiz.py --domain security` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
 
-[Table of contents](../CONTENTS.md) · [Previous chapter](05-project-management.md) · [Next chapter](07-community.md)
 
 ## Test the decision in a new situation
 
 Open the [security and administration decision round](../practice/decision-rounds/security.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+
+[Table of contents](../CONTENTS.md) · [Previous chapter](05-project-management.md) · [Next chapter](07-community.md)
