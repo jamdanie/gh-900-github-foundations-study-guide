@@ -4,6 +4,12 @@
 
 Choose a collaboration tool based on what you are trying to do. Describing a problem, discussing an idea, and proposing a file change are related activities with different outputs.
 
+Keywords to recognize: issue, pull request, diff, review, conflict.
+
+Learning goal: Propose and review a focused change.
+
+[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+
 ## Key terms
 
 | Term | Meaning |
@@ -41,7 +47,6 @@ Explain what you would do if a reviewer requested one more example in an open PR
 
 From the repository root, use `python scripts/quiz.py --domain collaboration` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
 
-[Table of contents](../CONTENTS.md) · [Previous chapter](02-repositories.md) · [Next chapter](04-modern-development.md)
 
 ## Follow-up: review a diagram and its claim
 
@@ -50,3 +55,5 @@ Complete [lab 14](../labs/14-explain-with-a-diagram.md), then try the [simulatio
 ## Test the decision in a new situation
 
 Open the [collaboration decision round](../practice/decision-rounds/collaboration.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+
+[Table of contents](../CONTENTS.md) · [Previous chapter](02-repositories.md) · [Next chapter](04-modern-development.md)
