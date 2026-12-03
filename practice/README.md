@@ -2,6 +2,10 @@
 
 [Table of contents](../CONTENTS.md) · [Topic finder](../docs/topic-finder.md) · [Review log](review-log.md)
 
+## Connected hands-on routes
+
+Start with [learning paths](../docs/learning-paths.md) for a suggested sequence. For terminal practice, use [staging](staging-lab/README.md), [remote copies](remote-lab/README.md), [revert](revert-lab/README.md), and [stash](stash-lab/README.md). For visual reasoning, use [table drills](visual-drills/README.md) and [documentation workshops](workshop/README.md). These exercises are separate from the quiz and existing Anki decks.
+
 ## Choose a practice format
 
 | What you need | Start here |
