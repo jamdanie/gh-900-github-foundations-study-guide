@@ -4,6 +4,16 @@ Free study notes, hands-on labs, Git command references, Anki flashcards, and or
 
 ## Table of contents
 
+| Find your next step | Open |
+| --- | --- |
+| Browse the guide by topic | [Main directory](CONTENTS.md) |
+| Read chapters with keyword cues | [Chapter directory](chapters/README.md) |
+| Follow a connected study route | [Learning paths](docs/learning-paths.md) |
+| Look up a word or command | [Keyword finder](docs/topic-finder.md) |
+| Choose a practical task | [Lab directory](labs/README.md) |
+| Find explanations and references | [Reference directory](docs/README.md) |
+
+
 [Open the full table of contents](CONTENTS.md) for chapter sections, labs, references, and practice. Use the [alphabetical topic finder](docs/topic-finder.md) when you know the term you need.
 
 1. [Git and GitHub basics](chapters/01-git-basics.md)
