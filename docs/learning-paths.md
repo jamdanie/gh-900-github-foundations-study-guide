@@ -16,3 +16,7 @@ Pick one route for the session. Read the explanation, predict an outcome, try th
 The optional Steam games already listed in the resource guide supply simulated observations. They are not required for these routes. Use the fictional case when you do not own a game. This directory does not claim new product features or revalidate publisher claims.
 
 After a session, use the [review log](../practice/review-log.md) to name one thing you can explain and one question to revisit. Keep your record specific to work you actually performed.
+
+## File selection: tracked, ignored, and historical
+
+The [six-step ignore lab](../practice/ignore-lab/README.md) explains why adding a pattern does not stop tracking an existing file. Practice matching rules, keeping a local file while removing its index entry, and inspecting the historical version. Use it before publishing notes and logs from a game or lab session.
