@@ -102,3 +102,7 @@ Every numbered lab now includes a result checkpoint and a starting point for inv
 [Six worked exercises](practice/workshop/README.md) cover reproducible reports, task scope, clear explanations, handoffs, game-resource claims, and correction priorities.
 
 [Back to the main page](README.md)
+
+## File selection: tracked, ignored, and historical
+
+The [six-step ignore lab](practice/ignore-lab/README.md) explains why adding a pattern does not stop tracking an existing file. Practice matching rules, keeping a local file while removing its index entry, and inspecting the historical version. Use it before publishing notes and logs from a game or lab session.
