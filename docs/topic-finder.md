@@ -38,3 +38,14 @@ If two terms seem interchangeable, explain what each changes and where the chang
 | Understand a tag and release note | [Tags and releases](tags-and-release-notes.md) |
 | Create and explain a diagram | [Diagram lab](../labs/14-explain-with-a-diagram.md) |
 | Review a simulation-based claim | [Worked review](../practice/worked-simulation-review.md) |
+
+## Command practice and learning routes
+
+| Keyword | Question to answer | Practice |
+| --- | --- | --- |
+| Index / staging | What will the next commit include? | [Staging lab](../practice/staging-lab/README.md) |
+| Remote / fetch / push | Which copy changed? | [Offline remote lab](../practice/remote-lab/README.md) |
+| Revert / history | Does restored content erase history? | [Correction lab](../practice/revert-lab/README.md) |
+| Stash / untracked | Which unfinished files were saved? | [Pause and resume](../practice/stash-lab/README.md) |
+| Game / simulation / visual | How can I turn an observation into GitHub practice? | [Learning paths](learning-paths.md) |
+| Report / handoff | Can someone continue my task? | [Documentation workshops](../practice/workshop/README.md) |
