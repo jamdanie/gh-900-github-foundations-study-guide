@@ -106,3 +106,7 @@ Every numbered lab now includes a result checkpoint and a starting point for inv
 ## File selection: tracked, ignored, and historical
 
 The [six-step ignore lab](practice/ignore-lab/README.md) explains why adding a pattern does not stop tracking an existing file. Practice matching rules, keeping a local file while removing its index entry, and inspecting the historical version. Use it before publishing notes and logs from a game or lab session.
+
+## Check what you remember after a lab
+
+Use the [six lab recall checkpoints and Anki cards](practice/checkpoints/README.md) to choose a command, explain the result, and handle a changed requirement. Keywords: staging, fetch, ignored files, evidence, review, finish conditions. These cards supplement the existing decks rather than changing their counts.
