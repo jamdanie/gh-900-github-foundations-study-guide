@@ -61,3 +61,7 @@ The [visual recall set](visual-recall.md) adds ten short-answer cards with a sep
 ## Apply a changed requirement
 
 The [chapter decision rounds](decision-rounds/README.md) contain 14 separate multiple-choice questions and their own Anki file. The [hands-on challenge pack](hands-on-challenges/README.md) adds eight practical tasks, including a browser-only edit, a history investigation, and a fictional game experiment. It does not add cards to any existing deck.
+
+## Check what you remember after a lab
+
+Use the [six lab recall checkpoints and Anki cards](checkpoints/README.md) to choose a command, explain the result, and handle a changed requirement. Keywords: staging, fetch, ignored files, evidence, review, finish conditions. These cards supplement the existing decks rather than changing their counts.
