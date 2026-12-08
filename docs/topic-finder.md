@@ -25,6 +25,7 @@ Use the middle column to choose the question you need answered. For an ordered r
 | Pull request review | Reading changes and checking the current run | [Read](../labs/10-review-a-pull-request.md) |
 | Security | Authentication, access, and merge requirements | [Read](../chapters/06-security-administration.md) |
 | Staging | Selecting the content of the next commit | [Read](../docs/git-step-by-step.md) |
+| Tags and versions | Name a checkpoint and compare it with later work | [Practice](../practice/tag-lab/README.md) |
 | Teams | Organization collaboration and repository access | [Read](../labs/04-team-management.md) |
 | Timelines | Dates, iterations, and roadmap views | [Read](../labs/08-timeline-and-file-maintenance.md) |
 
