@@ -55,3 +55,7 @@ For GitHub practice after playing, [the board-card challenge](../practice/hands-
 ## Practice reading the evidence
 
 The [six visual drills](../practice/visual-drills/README.md) use small tables to practice separating observations from explanations, reading task status, spotting missing screenshot context, and acting on review feedback. Use the supplied fictional examples without a game, or apply the questions to your own recorded observations. The drills add practice tasks; they do not claim new features or verified training outcomes for the listed games.
+
+## Practice GitHub decisions with a study group
+
+The [four GitHub missions](../practice/github-missions/README.md) use a fictional data-center study group to practice forks and templates, milestones, Project filters, and Actions artifacts versus caches. Each includes a worked answer and a changed scenario. A four-row Project dataset and four Anki cards support review. Complete the exercises from the supplied material, or apply them to notes from a game you already use.
