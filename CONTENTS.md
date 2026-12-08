@@ -46,6 +46,7 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 14. [Explain one relationship with a diagram](labs/14-explain-with-a-diagram.md)
 
 ## Practice and review
+- [Six-step version checkpoint lab: tags, branches, and comparisons](practice/tag-lab/README.md)
 - [Six-step stash lab: pause and resume unfinished notes](practice/stash-lab/README.md)
 - [Six-step correction lab: revert a committed mistake](practice/revert-lab/README.md)
 - [Six-step offline remote lab: push, fetch, and integrate](practice/remote-lab/README.md)
