@@ -32,3 +32,38 @@ class QuizTests(unittest.TestCase):
         bad = copy.deepcopy(QUESTIONS[0])
         bad["answer"] = "E"
         self.assertTrue(validate_questions([bad]))
+
+
+class QuizCliTests(unittest.TestCase):
+    def run_quiz(self, *args, answers=''):
+        import subprocess
+        import sys
+        script = Path(__file__).resolve().parents[1] / 'scripts/quiz.py'
+        return subprocess.run([sys.executable, str(script), *args], input=answers,
+                              capture_output=True, text=True, cwd=script.parent)
+
+    def test_selected_question_retries_once_and_separates_scores(self):
+        run = self.run_quiz('--ids', 'GHF-001', '--retry-missed', answers='A\nB\n')
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertIn('Result: 0/1', run.stdout)
+        self.assertIn('Result: 1/1', run.stdout)
+        self.assertEqual(run.stdout.count('Review round:'), 1)
+        self.assertIn('Missed question IDs: GHF-001', run.stdout)
+
+    def test_invalid_input_does_not_consume_question(self):
+        run = self.run_quiz('--ids', 'GHF-001', answers='wrong\nB\n')
+        self.assertIn('Enter A, B, C, D, or Q.', run.stdout)
+        self.assertIn('Result: 1/1', run.stdout)
+
+    def test_quit_and_eof_do_not_start_review(self):
+        for answers in ('A\nQ\n', 'A\n'):
+            run = self.run_quiz('--limit', '2', '--retry-missed', answers=answers)
+            self.assertEqual(run.returncode, 0)
+            self.assertNotIn('Review round:', run.stdout)
+            self.assertIn('Result: 0/1', run.stdout)
+
+    def test_invalid_selection_is_actionable(self):
+        for args in (('--ids', 'GHF-999'), ('--ids', 'GHF-001', '--domain', 'security'), ('--limit', '0')):
+            run = self.run_quiz(*args)
+            self.assertEqual(run.returncode, 2)
+            self.assertNotIn('Traceback', run.stderr)

@@ -16,16 +16,27 @@ def select_questions(questions, domain=None, limit=None, shuffle=False):
     return selected if limit is None else selected[:limit]
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--domain", choices=DOMAINS)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shuffle", action="store_true")
-    args = parser.parse_args()
+    parser.add_argument("--ids", nargs="+", help="Practice specific question IDs printed after a session")
+    parser.add_argument("--retry-missed", action="store_true", help="Repeat missed questions once after the first round")
+    args = parser.parse_args(argv)
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be at least 1")
-    questions = json.loads((ROOT / "practice/questions.json").read_text())
+    questions = json.loads((ROOT / "practice/questions.json").read_text(encoding="utf-8"))
+    if args.ids:
+        unknown = set(args.ids) - {q["id"] for q in questions}
+        if unknown:
+            parser.error("Unknown question IDs: " + ", ".join(sorted(unknown)))
+        questions = [q for q in questions if q["id"] in args.ids]
     selected = select_questions(questions, args.domain, args.limit, args.shuffle)
+    if not selected:
+        parser.error("No questions match this domain and ID selection")
+    missed = []
+    quit_early = False
     results = defaultdict(lambda: [0, 0])
     print("Original learning checks, not actual exam questions. Q quits.")
     for question in selected:
@@ -41,8 +52,11 @@ def main():
                 break
             print("Enter A, B, C, D, or Q.")
         if answer == "Q":
+            quit_early = True
             break
         correct = answer == question["answer"]
+        if not correct:
+            missed.append(question["id"])
         results[question["domain"]][0] += int(correct)
         results[question["domain"]][1] += 1
         print(f"{'Correct' if correct else 'Review this one'}. Answer: {question['answer']}")
@@ -55,6 +69,13 @@ def main():
     print(f"\nResult: {score}/{total} answered. This is not an exam score prediction.")
     for domain, (right, answered) in sorted(results.items()):
         print(f"{domain}: {right}/{answered}")
+
+    if missed:
+        print("Missed question IDs:", " ".join(missed))
+        print("Review later: python scripts/quiz.py --ids " + " ".join(missed))
+        if args.retry_missed and not quit_early:
+            print("\nReview round: repeated questions, scored separately from your first attempt.")
+            main(["--ids", *missed])
 
 
 if __name__ == "__main__":
