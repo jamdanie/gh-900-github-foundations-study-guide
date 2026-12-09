@@ -14,7 +14,7 @@ Pick one route for the session. Read the explanation, predict an outcome, try th
 | Automation | [Actions explained](actions-in-plain-language.md) → [automation lab](../labs/02-environments-and-actions.md) → [modern decisions](../practice/decision-rounds/modern.md) | Identify the event, job, runner, step, and actual result. |
 | Planning and access | [Project board](../labs/03-project-board.md) → [finish conditions](../practice/hands-on-challenges/05-project-acceptance.md) → [team access](../labs/04-team-management.md) | Explain the task's status and the access it needs. |
 
-The optional Steam games already listed in the resource guide supply simulated observations. They are not required for these routes. Use the fictional case when you do not own a game. This directory does not claim new product features or revalidate publisher claims.
+The optional Steam games already listed in the resource guide supply simulated observations. They are not required for these routes. Use the fictional case when you do not own a game. See the resource guide for the latest review date and access requirements.
 
 After a session, use the [review log](../practice/review-log.md) to name one thing you can explain and one question to revisit. Keep your record specific to work you actually performed.
 

@@ -5,13 +5,14 @@ Use the middle column to choose the question you need answered. For an ordered r
 | Topic | What you will find | Open |
 | --- | --- | --- |
 | Actions | Workflow, job, runner, and step | [Read](../docs/actions-in-plain-language.md) |
-| AI prompts | When to ask for explanations and how to verify them | [Read](../docs/copilot-prompts.md) |
+| AI prompts and policies | Client commands, access, and evidence | [Read](copilot-prompts.md) · [Decide](copilot-prompts.md#check-your-decision) |
 | Anki | Importing the existing flashcard deck | [Read](../practice/README.md) |
 | Branch | A line of development and the Git command sequence | [Read](../docs/git-step-by-step.md) |
 | CODEOWNERS | Path ownership versus required approval | [Read](../docs/foundations-reference.md) |
 | Cache and artifact | Reuse dependencies versus retain run output | [Practice](../practice/github-missions/04-artifact-or-cache.md) |
 | Commit | What gets recorded and what remains local | [Read](../docs/git-step-by-step.md) |
 | Dependencies | Dependencies, dependents, and security alerts | [Read](../docs/insights-and-security-tools.md) |
+| Enterprise Managed Users | Identity-provider-managed accounts versus personal accounts | [Read and practice](foundations-reference.md#managed-account-check) |
 | Environments | Development setup versus deployment settings | [Read](../docs/actions-in-plain-language.md) |
 | Fetch and pull | Downloading history versus integrating it | [Read](../docs/command-dictionary.md) |
 | Fork and template | Contributing back versus starting a separate project | [Read](../docs/common-decisions.md) |
@@ -25,6 +26,7 @@ Use the middle column to choose the question you need answered. For an ordered r
 | Projects | Boards, tables, planning, and filtered views | [Read](../chapters/05-project-management.md) · [Practice](../practice/github-missions/03-read-a-filtered-board.md) |
 | Pull request review | Reading changes and checking the current run | [Read](../labs/10-review-a-pull-request.md) |
 | Security | Authentication, access, and merge requirements | [Read](../chapters/06-security-administration.md) |
+| Review missed answers | Retry once or select questions by ID | [Quiz instructions](../practice/README.md#multiple-choice-practice) |
 | Staging | Selecting the content of the next commit | [Read](../docs/git-step-by-step.md) |
 | Tags and versions | Name a checkpoint and compare it with later work | [Practice](../practice/tag-lab/README.md) |
 | Teams | Organization collaboration and repository access | [Read](../labs/04-team-management.md) |

@@ -4,7 +4,7 @@
 
 Read the chapters in order or jump straight to a weak topic. Each chapter introduces terms, works through a small example, and links to the existing guides and hands-on labs. This is a GH-900 guide with a chapter-based layout, not a CompTIA exam guide.
 
-The seven chapter groups follow the [official GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900), checked November 18, 2026. See the [exam map](docs/exam-map.md) for weighting and the [objective checklist](docs/exam-outline.md) for detailed coverage.
+The seven chapter groups follow the [official GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900), checked December 9, 2026. See the [exam map](docs/exam-map.md) for weighting and the [objective checklist](docs/exam-outline.md) for detailed coverage.
 
 [Chapters](#chapters) · [References](#reference-desk) · [Labs](#labs-in-order) · [Practice](#practice-and-review) · [Visual resources](#visual-learning-and-hands-on-challenges) · [Troubleshooting](#troubleshooting-and-guided-sessions) · [Simulation](#publishing-and-simulation-case-study) · [Decision rounds](#chapter-decision-rounds)
 
@@ -46,6 +46,9 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 14. [Explain one relationship with a diagram](labs/14-explain-with-a-diagram.md)
 
 ## Practice and review
+
+Start with the [practice directory](practice/README.md) to compare formats and find all five Anki decks. For the CLI, use `--retry-missed` or `--ids` to revisit mistakes.
+
 - [Six-step version checkpoint lab: tags, branches, and comparisons](practice/tag-lab/README.md)
 - [Six-step stash lab: pause and resume unfinished notes](practice/stash-lab/README.md)
 - [Six-step correction lab: revert a committed mistake](practice/revert-lab/README.md)
@@ -103,7 +106,6 @@ Every numbered lab now includes a result checkpoint and a starting point for inv
 
 [Six worked exercises](practice/workshop/README.md) cover reproducible reports, task scope, clear explanations, handoffs, game-resource claims, and correction priorities.
 
-[Back to the main page](README.md)
 
 ## File selection: tracked, ignored, and historical
 
@@ -112,3 +114,5 @@ The [six-step ignore lab](practice/ignore-lab/README.md) explains why adding a p
 ## Check what you remember after a lab
 
 Use the [six lab recall checkpoints and Anki cards](practice/checkpoints/README.md) to choose a command, explain the result, and handle a changed requirement. Keywords: staging, fetch, ignored files, evidence, review, finish conditions. These cards supplement the existing decks rather than changing their counts.
+
+[Back to the main page](README.md)

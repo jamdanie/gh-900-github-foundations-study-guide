@@ -1,67 +1,79 @@
 # Practice guide
 
-[Table of contents](../CONTENTS.md) · [Topic finder](../docs/topic-finder.md) · [Review log](review-log.md)
+[Main contents](../CONTENTS.md) · [Keyword finder](../docs/topic-finder.md) · [Review log](review-log.md)
 
-## Connected hands-on routes
-
-Start with [learning paths](../docs/learning-paths.md) for a suggested sequence. For terminal practice, use [staging](staging-lab/README.md), [remote copies](remote-lab/README.md), [revert](revert-lab/README.md), and [stash](stash-lab/README.md). For visual reasoning, use [table drills](visual-drills/README.md) and [documentation workshops](workshop/README.md). These exercises are separate from the quiz and existing Anki decks.
+Choose one format for a session. Explain your answer before reading the solution, then try a changed situation. These are original exercises, not recalled exam questions.
 
 ## Choose a practice format
 
-| What you need | Start here |
+| Goal | Open |
 | --- | --- |
-| Complete a task with a worked example and finish check | [Eight hands-on challenges](hands-on-challenges/README.md) |
-| Explain a basic next step | [Eight beginner checks](beginner-checks.md) |
-| Review one small concept | [Thirty topic cards](cards/README.md) |
-| Apply a concept when a requirement changes | [Ten scenarios](scenario-workbook.md) |
-| Answer multiple-choice questions | [Question bank](questions.md) or the CLI below |
-| Repeat concepts in flashcards | Anki import instructions below |
-| Decide what to study next | [Review log](review-log.md) |
+| Learn the first steps | [Eight beginner checks](beginner-checks.md) |
+| Answer one question at a time | [35 browser questions](questions.md) or the CLI below |
+| Compare feature choices | [Seven decision rounds](decision-rounds/README.md), 14 questions |
+| Explain a changed situation | [Ten scenarios](scenario-workbook.md) |
+| Review a short concept | [Thirty topic cards](cards/README.md) |
+| Complete a practical task | [Eight hands-on challenges](hands-on-challenges/README.md) |
+| Read visual evidence | [Six visual drills](visual-drills/README.md) |
+| Improve a report or handoff | [Six documentation workshops](workshop/README.md) |
+| Plan and review GitHub work | [Four GitHub missions](github-missions/README.md), with a Project dataset |
+| Apply a workflow without a game | [Fictional simulation](simulation-case-study.md) and [worked review](worked-simulation-review.md) |
+| Connect a chapter to an activity | [Seven visual missions](visual-missions.md) |
+| Choose a resource and finish condition | [Learning routes](choose-your-learning-route.md) |
+| Investigate an unexpected result | [Eight troubleshooting challenges](troubleshooting-challenges.md) |
+| Explain what you actually observed | [Learning evidence](learning-evidence.md) |
+
+## Connected hands-on routes
+
+Start with [learning paths](../docs/learning-paths.md). These local Git exercises need Git and a terminal but no game or GitHub login:
+
+| Question | Lab |
+| --- | --- |
+| What will my commit contain? | [Staging](staging-lab/README.md) |
+| Which repository copy changed? | [Offline remotes](remote-lab/README.md) |
+| How do I reverse a committed mistake? | [Revert](revert-lab/README.md) |
+| How do I pause unfinished work? | [Stash](stash-lab/README.md) |
+| Why is an ignored file still tracked? | [Ignore rules](ignore-lab/README.md) |
+| Which content belongs to a version? | [Tags](tag-lab/README.md) |
+
+These detailed command exercises support understanding; their individual flags are not separate exam objectives.
 
 ## Multiple-choice practice
 
-This starter set contains 35 original questions: five in each domain. It is not a full or exam-weighted mock test. Questions do not come from recalled exam content.
+Use Python 3.11 or newer from the repository root:
 
-Run `python scripts/quiz.py` from the repo root for one question at a time. The program waits for A, B, C, or D, explains every choice, and shows results by domain. Enter Q to quit. Results are printed locally and are not uploaded or saved.
+```sh
+python scripts/quiz.py --domain basics
+python scripts/quiz.py --shuffle --limit 10 --retry-missed
+python scripts/quiz.py --ids GHF-001 GHF-002
+```
 
-Use `--domain` with `basics`, `repositories`, `collaboration`, `modern`, `projects`, `security`, or `community`. Use `--shuffle` to change question order and `--limit 10` for a short session. The choices retain their original letters.
+Use `py` or `python3` if needed. No packages need installing. Enter A, B, C, or D; Q quits. Invalid input asks again without scoring the question. End-of-input also quits cleanly.
 
-For browser reading, open [questions and explanations](questions.md). Answers are inside expandable sections.
+The program explains every option and prints results by domain plus missed IDs. Copy those IDs into `--ids` for a later session. `--retry-missed` repeats only your missed questions once, after you complete the first round, with a separate score. Quitting skips that round. Seeing the same answer again is recall practice, not independent evidence of readiness.
+
+Domain values: `basics`, `repositories`, `collaboration`, `modern`, `projects`, `security`, `community`. You can combine IDs and a domain; a selection with no matches reports an error. `--limit` must be positive. Shuffle changes question order, not choice letters. Nothing is saved or uploaded.
+
+The bank contains five questions per domain, 35 total. It is not weighted like the exam. For browser reading, use [questions and explanations](questions.md).
 
 ## Anki import
 
-Import `anki.tsv` as a tab-separated text file using a Basic note type. Map column 1 to Front, column 2 to Back, and column 3 to Tags. Enable HTML in fields. Exclude the first header row from import if Anki does not recognize it automatically. Preview one note before completing the import.
+| Deck | Cards | Header row? | Review instructions |
+| --- | --- | --- | --- |
+| [Main quiz](anki.tsv) | 35 | Yes: Front, Back, Tags | Full questions, all choices, explanations, and sources |
+| [Visual recall](visual-recall.tsv) | 10 | No | [Short-answer guide](visual-recall.md) |
+| [Decision rounds](decision-rounds/decision-rounds.tsv) | 14 | No | [Round directory](decision-rounds/README.md) |
+| [Lab checkpoints](checkpoints/recall.tsv) | 6 | No | [Checkpoint directory](checkpoints/README.md) |
+| [GitHub missions](github-missions/recall.tsv) | 4 | No | [Mission directory](github-missions/README.md) |
 
-Every front contains the full question and every choice. The back repeats the choices, marks the correct answer, explains each option, and gives a key idea and source. Domain tags let you study a weak section separately.
+Download the raw TSV, not the GitHub webpage. Import as tab-separated UTF-8 text with a Basic note type. Map column 1 to Front, column 2 to Back, and column 3 to Tags. Enable HTML in fields so line breaks and emphasis display correctly. For the main quiz, exclude the header row if the importer does not recognize it. Check the preview and expected count before importing. Separate decks make the sets easier to review independently.
+
+The five files contain 69 cards in total. Their counts are checked automatically. Content overlaps intentionally across learning formats; these are not 69 unique exam objectives.
 
 ## Review what you missed
 
-After a wrong answer, explain which word in the scenario changes the decision. Return to the matching guide or lab and demonstrate the concept. Later, try a different example. Repeatedly recognizing the same answer does not show that you can apply the concept in a new situation.
+Explain which requirement changes the decision, use the linked guide or lab, and record one result in the [review log](review-log.md). For AI-policy and managed-account decisions, try the worked checks in the [Copilot guide](../docs/copilot-prompts.md#check-your-decision) and [account reference](../docs/foundations-reference.md#managed-account-check).
 
-## Short-answer practice
+## Validation for contributors
 
-The [scenario workbook](scenario-workbook.md) adds 10 original exercises with explanations and changed conditions. It is separate from the 35-question CLI quiz and TSV deck. Use it to practice explaining your choice instead of recognizing an answer letter.
-
-## Before the quiz
-
-Try the [eight beginner checks](beginner-checks.md) if the terms still feel unfamiliar. Each asks for a next step and explains the reason. These are separate from the CLI quiz and Anki deck.
-
-## Learn by seeing and doing
-
-Try the [seven hands-on missions](visual-missions.md) when reading alone is not helping. Use the [visual resource guide](../docs/visual-learning-resources.md) to choose a browser simulation, a downloadable Git game, or an official repository-based course. Keep a small [evidence note](learning-evidence.md) explaining what changed and what you checked.
-
-These missions supplement the existing question bank and flashcards; they do not change the quiz or Anki card counts.
-
-## Apply the workflow to one case
-
-The [simulation case study](simulation-case-study.md) provides a fictional scenario and asks you to turn observations into a reviewed note. Compare your result with the [worked review](worked-simulation-review.md). No game purchase or actual infrastructure changes are needed.
-
-The [visual recall set](visual-recall.md) adds ten short-answer cards with a separate TSV download. These do not change the existing 35-question CLI quiz or its Anki file.
-
-## Apply a changed requirement
-
-The [chapter decision rounds](decision-rounds/README.md) contain 14 separate multiple-choice questions and their own Anki file. The [hands-on challenge pack](hands-on-challenges/README.md) adds eight practical tasks, including a browser-only edit, a history investigation, and a fictional game experiment. It does not add cards to any existing deck.
-
-## Check what you remember after a lab
-
-Use the [six lab recall checkpoints and Anki cards](checkpoints/README.md) to choose a command, explain the result, and handle a changed requirement. Keywords: staging, fetch, ignored files, evidence, review, finish conditions. These cards supplement the existing decks rather than changing their counts.
+Run `python -m unittest discover -s tests -v` and `python scripts/check_content.py`. The validator covers the JSON question schema, TSV field/count/tag structure, duplicate fronts within each deck, and local inline Markdown links and ATX heading anchors. It skips fenced examples. It is not a general Markdown parser or an external-link/factual checker. Register a new TSV's count and header setting in `DECKS` in the checker.

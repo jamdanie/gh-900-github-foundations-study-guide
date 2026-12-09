@@ -15,3 +15,5 @@ Read in order if you are new. If you know your weak topic, use the keywords to j
 | [7. Community](07-community.md) | open source, InnerSource, Marketplace, Sponsors | Choose a useful contribution and follow its guidance. |
 
 Use the [exam outline](../docs/exam-outline.md) to check scope. The practice tasks support learning; completing them does not predict an exam result.
+
+After each chapter, use its quiz domain and a linked exercise. The [practice directory](../practice/README.md) lists every deck and shows how to retry missed questions. The [coverage review](../docs/exam-outline.md#coverage-review) distinguishes runnable practice from conceptual coverage.
