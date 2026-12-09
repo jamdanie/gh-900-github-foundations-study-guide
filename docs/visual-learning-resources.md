@@ -2,7 +2,9 @@
 
 [Table of contents](../CONTENTS.md)
 
-Reviewed November 19, 2026. Start with the free Git resources for GH-900. The Steam games below are optional ways to explore infrastructure; buying them is not necessary for this guide.
+Publisher pages and course repository links reviewed December 9, 2026. Start with the free Git resources for GH-900. The Steam games below are optional ways to explore infrastructure; buying them is not necessary for this guide.
+
+This review checked published descriptions and access information, not installed games or completed courses. The browser simulator requires JavaScript; Oh My Git! lists Windows, macOS, and Linux downloads. Use the supplied fictional case if a tool does not run on your device.
 
 ## Pick a resource by the task
 
@@ -13,7 +15,7 @@ Reviewed November 19, 2026. Start with the free Git resources for GH-900. The St
 | [Introduction to GitHub](https://github.com/skills/introduction-to-github) | Official interactive course; GitHub account needed | Work through GitHub's introductory repository workflow | Explain your branch, commit, and PR |
 | [Communicate using Markdown](https://github.com/skills/communicate-using-markdown) | Official interactive course; GitHub account needed | Practice writing structured project communication | Compare the Markdown source with its rendered preview |
 
-GitHub Skills now directs visitors to [GitHub Learn](https://learn.github.com/). The direct course links above make the starting point easier to find. Check account and Actions usage settings before running repository-based exercises; these are real repositories, not isolated browser simulations.
+The [GitHub Learn portal](https://learn.github.com/) is also available; its interactive content was not readable in this review. The direct course links above make the starting point easier to find. Check account and Actions usage settings before running repository-based exercises; these are real repositories, not isolated browser simulations.
 
 Oh My Git! provides a card interface, an integrated terminal, and visual feedback. Its [download page](https://blinry.itch.io/oh-my-git) lists Windows, macOS, and Linux builds. If an older build does not work on your system, use the browser option instead.
 
@@ -26,7 +28,7 @@ These are two different products. We have reviewed their publisher descriptions,
 | [Data Center, by Waseku](https://store.steampowered.com/app/4170200/Data_Center/) | Build racks, connect servers and switches, observe colored packet flow, and manage capacity and failures | A visual source of problems you can document and track in GitHub |
 | [Data Center Simulator, by Nicolas Ray](https://store.steampowered.com/app/4535710/Data_Center_Simulator/) | Technician tasks involving diagnostics, cabling, hardware, and facility operations | An optional source of simulated maintenance scenarios for issues and review notes |
 
-Both full games are paid. The Data Center Simulator listing offered a demo when reviewed. Check the current store listing, system requirements, and regional price before deciding; no purchase is required here.
+Both full games are paid. The Data Center Simulator listing showed a demo on December 9, 2026. Check the current store listing, system requirements, and regional price before deciding; no purchase is required here.
 
 The Data Center listing emphasizes visual building without complex command lines. Do not treat it as a Linux shell lab. Neither listing establishes GH-900 exam coverage. Game results are simulated results, not workplace experience or proof that a real facility procedure is safe.
 

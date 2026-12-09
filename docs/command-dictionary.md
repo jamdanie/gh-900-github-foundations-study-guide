@@ -2,6 +2,18 @@
 
 Run Git commands in a terminal opened inside your repository. They work with the same local files that your editor displays. A Git command changes or inspects version control; a Copilot slash command asks an AI assistant to do something in chat.
 
+## Choose the right input box
+
+| Input | Where it belongs | What it operates on |
+| --- | --- | --- |
+| `git status` | Terminal with Git installed | Local repository state |
+| `gh issue list` | Terminal with GitHub CLI installed and authenticated | GitHub service data |
+| Stage or Commit button | Editor's Git interface | The opened repository's changes |
+| `/explain` | A supporting Copilot Chat client | Code supplied as chat context |
+| “Explain this diff” | AI chat text | A request whose response still needs checking |
+
+Visual Studio and Visual Studio Code are different applications. Their Git interfaces can operate on the same repository format, but their menus, extensions, and Copilot commands differ. Use the [editor walkthrough](../labs/01-git-and-editors.md) for the matching interface. A terminal embedded in either editor still runs terminal commands.
+
 ## Start, inspect, and save
 
 | Command | Plain meaning | When and why |

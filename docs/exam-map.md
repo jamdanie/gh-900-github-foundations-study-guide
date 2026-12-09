@@ -12,6 +12,8 @@ The official study guide identifies these domains for the outline effective Janu
 | Understand privacy, security, and administration | 10–15% | Lab 4 and foundations reference |
 | Explore the GitHub community | 5–10% | Lab 5 and foundations reference |
 
+Verified against the official outline December 9, 2026. See the [coverage review](exam-outline.md#coverage-review) for what is practiced and what remains conceptual.
+
 Source: [Microsoft Learn GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900).
 
 ## Choose your next session

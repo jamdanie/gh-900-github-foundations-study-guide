@@ -67,3 +67,19 @@ Use [common decisions](common-decisions.md) to compare similar features, [lab 7]
 ## Applying the topics
 
 Practice Git integration in [lab 9](../labs/09-merge-conflicts.md), inspect a proposed change in [lab 10](../labs/10-review-a-pull-request.md), and compare evidence in the [insights guide](insights-and-security-tools.md). The [scenario workbook](../practice/scenario-workbook.md) asks you to explain decisions and then change them when the situation changes.
+
+## Coverage review
+
+Compared with the official January 2026 outline on December 9, 2026. All seven domain groups are represented in this checklist. Representation means there is a reading or practice route; it does not mean the small quiz tests every objective.
+
+| Area | Where to inspect or practice | Remaining boundary |
+| --- | --- | --- |
+| Git, accounts, Flow, Markdown, Desktop/Mobile | [Basics chapter](../chapters/01-git-basics.md), [editor lab](../labs/01-git-and-editors.md) | Desktop and Mobile are feature comparisons, not tested UI walkthroughs |
+| Repository files, maintenance, metrics | [Repository chapter](../chapters/02-repositories.md), [insights guide](insights-and-security-tools.md) | Metrics availability varies with access and repository |
+| Issues, PRs, notifications, publishing | [Collaboration chapter](../chapters/03-collaboration.md), [publishing comparison](choose-a-publishing-feature.md) | Account-specific settings must be inspected in the learner's sandbox |
+| Actions, AI, hosted development | [Modern chapter](../chapters/04-modern-development.md), [AI decisions](copilot-prompts.md#check-your-decision) | Hosted compute and paid AI features are optional; local alternatives are provided |
+| Projects, labels, milestones, replies | [Planning chapter](../chapters/05-project-management.md), [feature missions](../practice/github-missions/README.md) | A table exercise does not demonstrate a live Project automation |
+| Authentication, roles, managed users, policies | [Security chapter](../chapters/06-security-administration.md), [managed-account check](foundations-reference.md#managed-account-check) | Enterprise administration is studied through scenarios, not provisioned infrastructure |
+| Open source, Sponsors, Marketplace, InnerSource | [Community chapter](../chapters/07-community.md), [Marketplace lab](../labs/05-marketplace-and-ai.md) | No purchase, sponsorship, or app installation is required |
+
+The main bank remains 35 questions; the five separate deck files contain 69 cards in total. The additional worked questions in the AI and account references are not added to those counts. Use official training and assessment feedback to identify gaps beyond these samples.

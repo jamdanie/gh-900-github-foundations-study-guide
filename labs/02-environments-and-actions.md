@@ -25,7 +25,7 @@ python -m unittest discover -s tests -v
 python scripts/check_content.py
 ```
 
-Expected: all tests pass and the content check reports no errors. The content check validates question structure and local Markdown file links; it does not verify external websites or the truth of every statement.
+Expected: all tests pass and the content check reports no errors. The content check validates question structure, all five TSV decks, and local Markdown files and heading links; it does not verify external websites or the truth of every statement.
 
 ## Make the test fail on purpose
 
@@ -66,3 +66,7 @@ Identify the failed assertion in the earlier run and the passing result for the 
 If you get stuck: If the manual run is unavailable, check the default-branch workflow, workflow_dispatch trigger, and repository access. If the summary uses the fallback, inspect the variable name and scope.
 
 Use the [troubleshooting guide](../docs/troubleshooting-first-steps.md) to choose an inspection and the [challenge workbook](../practice/troubleshooting-challenges.md) to practice the reasoning without changing a live repository.
+
+## Finish and clean up
+
+Finish when you can identify a failure, its correction, and the result for the corrected commit. Stop any Codespace you started. After merging and confirming the fix, delete the completed practice branch if you no longer need it. If you created a disposable environment only for this lab, remove it after recording the non-sensitive summary; do not change shared environments. The local test route creates no hosted resources.

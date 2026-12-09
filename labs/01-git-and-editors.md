@@ -69,3 +69,7 @@ Use the local log and GitHub's branch selector. Compare the commit identifier, n
 If you get stuck: If the commit is local only, inspect the push result and remote. If it is on the study branch only, confirm whether the PR has merged.
 
 Use the [troubleshooting guide](../docs/troubleshooting-first-steps.md) to choose an inspection and the [challenge workbook](../practice/troubleshooting-challenges.md) to practice the reasoning without changing a live repository.
+
+## Finish and clean up
+
+Finish when the note is on your fork's main branch and your local main, and you can explain how each copy changed. After confirming the merge, you may remove the completed practice branch through your fork's interface. Keep the note and commit history as evidence. Visual Studio is the IDE; VS Code is a separate editor. Use the controls for the application you actually opened.

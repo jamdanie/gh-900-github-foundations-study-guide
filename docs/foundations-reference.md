@@ -71,3 +71,23 @@ Source: [Contributing to open source](https://docs.github.com/en/get-started/exp
 ## More practice for common gaps
 
 Use [common decisions](common-decisions.md) to compare similar features, [lab 7](../labs/07-markdown-and-triage.md) for Markdown and triage, and [lab 8](../labs/08-timeline-and-file-maintenance.md) for planning and file maintenance. Questions GHF-022 through GHF-035 cover the added material.
+
+## Managed account check
+
+An enterprise wants its identity provider to create and manage employees' GitHub accounts. Which feature directly addresses that requirement?
+
+A. A shared personal account for everyone.
+B. Enterprise Managed Users.
+C. A Project assignee field.
+D. A CODEOWNERS rule.
+
+<details>
+<summary>Answer and explanations</summary>
+
+**B** connects managed account lifecycle and authentication with the identity provider. A removes individual accountability and does not provide managed provisioning. C records task responsibility. D associates repository paths with owners for review; it does not create accounts.
+
+Changed scenario: a volunteer wants to contribute to an unrelated public project. A managed user account is not a general-purpose public contribution identity. Use the appropriate personal account and follow the project's contribution process. Do not copy enterprise code into it.
+
+</details>
+
+The [Enterprise Managed Users documentation](https://docs.github.com/en/enterprise-cloud@latest/admin/concepts/identity-and-access-management/enterprise-managed-users), reviewed December 9, 2026, explains account provisioning and authentication through the identity provider and restrictions on public content and collaboration outside the enterprise. You can complete this reasoning exercise without an enterprise subscription or changing any account settings.
