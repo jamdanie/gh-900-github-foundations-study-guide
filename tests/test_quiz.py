@@ -67,3 +67,25 @@ class QuizCliTests(unittest.TestCase):
             run = self.run_quiz(*args)
             self.assertEqual(run.returncode, 2)
             self.assertNotIn('Traceback', run.stderr)
+
+
+class ReviewRouteTests(unittest.TestCase):
+    def test_only_missed_domains_are_prioritized(self):
+        from scripts.quiz import review_routes
+        routes = review_routes({"basics": [1, 3], "security": [0, 1], "modern": [2, 2]})
+        self.assertEqual([(d, n) for d, n, _ in routes], [("basics", 2), ("security", 1)])
+
+    def test_empty_or_perfect_session_has_no_remediation(self):
+        from scripts.quiz import review_routes
+        self.assertEqual(review_routes({}), [])
+        self.assertEqual(review_routes({"basics": [1, 1]}), [])
+
+    def test_every_domain_has_an_existing_guide(self):
+        from scripts.quiz import DOMAINS, REVIEW_GUIDES, ROOT
+        self.assertEqual(set(DOMAINS), set(REVIEW_GUIDES))
+        self.assertTrue(all((ROOT / path).is_file() for path in REVIEW_GUIDES.values()))
+
+    def test_cli_prints_relevant_route(self):
+        run = QuizCliTests().run_quiz('--ids', 'GHF-001', answers='A\n')
+        self.assertIn('basics: 1 missed -> chapters/01-git-basics.md', run.stdout)
+        self.assertNotIn('chapters/06-security-administration.md', run.stdout)

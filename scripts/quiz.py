@@ -8,6 +8,25 @@ import random
 ROOT = Path(__file__).resolve().parents[1]
 DOMAINS = ("basics", "repositories", "collaboration", "modern", "projects", "security", "community")
 
+REVIEW_GUIDES = {
+    "basics": "chapters/01-git-basics.md",
+    "repositories": "chapters/02-repositories.md",
+    "collaboration": "chapters/03-collaboration.md",
+    "modern": "chapters/04-modern-development.md",
+    "projects": "chapters/05-project-management.md",
+    "security": "chapters/06-security-administration.md",
+    "community": "chapters/07-community.md",
+}
+
+
+def review_routes(results):
+    """Return only missed domains, largest number missed first."""
+    return sorted(
+        ((domain, answered - right, REVIEW_GUIDES[domain])
+         for domain, (right, answered) in results.items() if answered > right),
+        key=lambda item: (-item[1], item[0]),
+    )
+
 
 def select_questions(questions, domain=None, limit=None, shuffle=False):
     selected = [q for q in questions if domain is None or q["domain"] == domain]
@@ -69,6 +88,13 @@ def main(argv=None):
     print(f"\nResult: {score}/{total} answered. This is not an exam score prediction.")
     for domain, (right, answered) in sorted(results.items()):
         print(f"{domain}: {right}/{answered}")
+
+    routes = review_routes(results)
+    if routes:
+        print("\nNext study steps (paths relative to the repository root):")
+        for domain, count, guide in routes:
+            print(f"{domain}: {count} missed -> {guide}")
+        print("Read the guide, try a linked exercise, then explain a changed scenario.")
 
     if missed:
         print("Missed question IDs:", " ".join(missed))

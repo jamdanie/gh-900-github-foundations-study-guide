@@ -50,7 +50,7 @@ python scripts/quiz.py --ids GHF-001 GHF-002
 
 Use `py` or `python3` if needed. No packages need installing. Enter A, B, C, or D; Q quits. Invalid input asks again without scoring the question. End-of-input also quits cleanly.
 
-The program explains every option and prints results by domain plus missed IDs. Copy those IDs into `--ids` for a later session. `--retry-missed` repeats only your missed questions once, after you complete the first round, with a separate score. Quitting skips that round. Seeing the same answer again is recall practice, not independent evidence of readiness.
+The program explains every option and prints results by domain plus missed IDs. It also prints chapter paths for domains you missed, ordered by the number missed. These paths are relative to the repository root; open the matching chapter locally or through the chapter directory. A perfect or unanswered session produces no remediation list. Copy those IDs into `--ids` for a later session. `--retry-missed` repeats only your missed questions once, after you complete the first round, with a separate score. Quitting skips that round. Seeing the same answer again is recall practice, not independent evidence of readiness.
 
 Domain values: `basics`, `repositories`, `collaboration`, `modern`, `projects`, `security`, `community`. You can combine IDs and a domain; a selection with no matches reports an error. `--limit` must be positive. Shuffle changes question order, not choice letters. Nothing is saved or uploaded.
 
@@ -77,3 +77,14 @@ Explain which requirement changes the decision, use the linked guide or lab, and
 ## Validation for contributors
 
 Run `python -m unittest discover -s tests -v` and `python scripts/check_content.py`. The validator covers the JSON question schema, TSV field/count/tag structure, duplicate fronts within each deck, and local inline Markdown links and ATX heading anchors. It skips fenced examples. It is not a general Markdown parser or an external-link/factual checker. Register a new TSV's count and header setting in `DECKS` in the checker.
+
+## A repeatable daily session
+
+1. Choose a weak domain and answer a short set before opening explanations.
+2. Follow the chapter path printed for a missed domain and complete one linked exercise.
+3. Explain what changed and what evidence supports the result in your review log.
+4. Retry the missed IDs later. Use a changed scenario to check whether you understand the decision.
+
+For example, `python scripts/quiz.py --domain basics --limit 3` starts a short Git session. If you miss a question, the summary points to the basics chapter. An immediate retry can reinforce recall; it does not establish exam readiness.
+
+Commit a corrected explanation, completed exercise, or useful test when you have work worth sharing. A day spent reviewing can still be useful without a repository change. The quiz does not create commits or upload learning records.
