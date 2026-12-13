@@ -89,3 +89,31 @@ class ReviewRouteTests(unittest.TestCase):
         run = QuizCliTests().run_quiz('--ids', 'GHF-001', answers='A\n')
         self.assertIn('basics: 1 missed -> chapters/01-git-basics.md', run.stdout)
         self.assertNotIn('chapters/06-security-administration.md', run.stdout)
+
+
+class MixedRoundTests(unittest.TestCase):
+    def test_five_rounds_cover_bank_once_even_after_reordering(self):
+        from scripts.quiz import DOMAINS, mixed_round
+        ids = []
+        for number in range(1, 6):
+            group = mixed_round(QUESTIONS, number)
+            self.assertEqual(group, mixed_round(reversed(QUESTIONS), number))
+            self.assertEqual([q["domain"] for q in group], list(DOMAINS))
+            ids.extend(q["id"] for q in group)
+        self.assertCountEqual(ids, [q["id"] for q in QUESTIONS])
+
+    def test_round_rejects_partial_selection_and_out_of_range(self):
+        for args in (("--round", "0"), ("--round", "6"), ("--round", "1", "--limit", "2"),
+                     ("--round", "1", "--domain", "modern"), ("--round", "2", "--ids", "GHF-001")):
+            run = QuizCliTests().run_quiz(*args)
+            self.assertEqual(run.returncode, 2)
+
+    def test_round_retry_contains_only_misses(self):
+        from scripts.quiz import mixed_round
+        group = mixed_round(QUESTIONS, 1)
+        answers = ["A"] + [q["answer"] for q in group[1:]] + ["B"]
+        run = QuizCliTests().run_quiz("--round", "1", "--retry-missed", answers="\n".join(answers))
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertIn("Result: 6/7", run.stdout)
+        self.assertIn("Result: 1/1", run.stdout)
+        self.assertEqual(run.stdout.count("GHF-001 [basics]"), 2)

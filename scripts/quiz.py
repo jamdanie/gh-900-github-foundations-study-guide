@@ -35,8 +35,20 @@ def select_questions(questions, domain=None, limit=None, shuffle=False):
     return selected if limit is None else selected[:limit]
 
 
+def mixed_round(questions, number):
+    """Select one question per domain, ordered by stable question ID."""
+    groups = {domain: [] for domain in DOMAINS}
+    for question in sorted(questions, key=lambda q: q["id"]):
+        groups[question["domain"]].append(question)
+    if any(len(group) != 5 for group in groups.values()):
+        raise ValueError("Mixed rounds need exactly five questions per domain")
+    return [group[number - 1] for group in groups.values()]
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--round", type=int, choices=range(1, 6),
+                        help="Select one of five seven-domain practice rounds")
     parser.add_argument("--domain", choices=DOMAINS)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shuffle", action="store_true")
@@ -46,6 +58,14 @@ def main(argv=None):
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be at least 1")
     questions = json.loads((ROOT / "practice/questions.json").read_text(encoding="utf-8"))
+    if args.round is not None:
+        if args.ids or args.domain or args.limit is not None:
+            parser.error("--round selects a full set. Use it without --ids, --domain or --limit")
+        try:
+            questions = mixed_round(questions, args.round)
+        except ValueError as exc:
+            parser.error(str(exc))
+        print(f"Mixed round {args.round}/5 | one question per domain")
     if args.ids:
         unknown = set(args.ids) - {q["id"] for q in questions}
         if unknown:
