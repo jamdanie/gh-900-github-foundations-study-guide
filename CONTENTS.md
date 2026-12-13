@@ -47,6 +47,8 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 
 ## Practice and review
 
+[Choose a mixed round](practice/questions.md#mixed-rounds) or [pair it with a hands-on task](practice/README.md#five-mixed-practice-rounds). Each round includes one question from every chapter.
+
 Start with the [practice directory](practice/README.md) to compare formats and find all five Anki decks. For the CLI, use `--retry-missed` or `--ids` to revisit mistakes.
 
 - [Six-step version checkpoint lab: tags, branches, and comparisons](practice/tag-lab/README.md)

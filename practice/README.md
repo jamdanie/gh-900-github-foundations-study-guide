@@ -78,6 +78,22 @@ Explain which requirement changes the decision, use the linked guide or lab, and
 
 Run `python -m unittest discover -s tests -v` and `python scripts/check_content.py`. The validator covers the JSON question schema, TSV field/count/tag structure, duplicate fronts within each deck, and local inline Markdown links and ATX heading anchors. It skips fenced examples. It is not a general Markdown parser or an external-link/factual checker. Register a new TSV's count and header setting in `DECKS` in the checker.
 
+## Five mixed practice rounds
+
+Run `python scripts/quiz.py --round 1 --retry-missed` from the repository root. Each round gives you one question from each of the seven domains. Choose rounds 1 through 5 in order to cover the 35 questions once before retries. You pick the number yourself, so missing a day never skips material. Add `--shuffle` to change the order within a round. Use `--domain`, `--limit`, or `--ids` separately for focused review.
+
+After each round, use the first missed chapter in the summary. If you answered everything correctly, try the challenge below without notes.
+
+| Round | Practice task | How to check your work |
+| --- | --- | --- |
+| 1 | [Stage one file](staging-lab/README.md) | Point to a line saved locally but absent from the staged version. |
+| 2 | [Review a change](hands-on-challenges/03-review-the-diff.md) | Quote the claim the evidence fails to support and propose a narrower sentence. |
+| 3 | [Filter the board](github-missions/03-read-a-filtered-board.md) | Explain why each hidden row disappears, then clear the filter. |
+| 4 | [Read a workflow result](github-missions/04-artifact-or-cache.md) | Name the commit a report covers and what needs rechecking after an edit. |
+| 5 | [Choose a contribution route](github-missions/01-fork-or-template.md) | Change the goal from a personal notebook to an upstream correction and explain your new choice. |
+
+Write the round number and one missed ID in your [review log](review-log.md). The quiz keeps no history. If you stop midway, rerun the same round or select the remaining IDs from the [browser index](questions.md#mixed-rounds).
+
 ## A repeatable daily session
 
 1. Choose a weak domain and answer a short set before opening explanations.

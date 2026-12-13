@@ -2,6 +2,18 @@
 
 Choose an answer and explain your reasoning before expanding the explanation. These are original learning checks, not recalled exam questions.
 
+## Mixed rounds
+
+Choose a row and open each question before expanding its answer. Use your browser’s Back button to return to the row. The [five practice tasks](README.md#five-mixed-practice-rounds) pair each round with something you can check.
+
+| Round | Git basics | Repositories | Collaboration | Modern | Projects | Security | Community |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [GHF-001](#ghf-001--basics) | [GHF-004](#ghf-004--repositories) | [GHF-007](#ghf-007--collaboration) | [GHF-010](#ghf-010--modern) | [GHF-013](#ghf-013--projects) | [GHF-016](#ghf-016--security) | [GHF-019](#ghf-019--community) |
+| 2 | [GHF-002](#ghf-002--basics) | [GHF-005](#ghf-005--repositories) | [GHF-008](#ghf-008--collaboration) | [GHF-011](#ghf-011--modern) | [GHF-014](#ghf-014--projects) | [GHF-017](#ghf-017--security) | [GHF-020](#ghf-020--community) |
+| 3 | [GHF-003](#ghf-003--basics) | [GHF-006](#ghf-006--repositories) | [GHF-009](#ghf-009--collaboration) | [GHF-012](#ghf-012--modern) | [GHF-015](#ghf-015--projects) | [GHF-018](#ghf-018--security) | [GHF-021](#ghf-021--community) |
+| 4 | [GHF-022](#ghf-022--basics) | [GHF-024](#ghf-024--repositories) | [GHF-026](#ghf-026--collaboration) | [GHF-028](#ghf-028--modern) | [GHF-030](#ghf-030--projects) | [GHF-032](#ghf-032--security) | [GHF-034](#ghf-034--community) |
+| 5 | [GHF-023](#ghf-023--basics) | [GHF-025](#ghf-025--repositories) | [GHF-027](#ghf-027--collaboration) | [GHF-029](#ghf-029--modern) | [GHF-031](#ghf-031--projects) | [GHF-033](#ghf-033--security) | [GHF-035](#ghf-035--community) |
+
 ## GHF-001 · basics
 
 You committed a note locally, but your branch on GitHub has not changed. What normally sends the commit to GitHub?

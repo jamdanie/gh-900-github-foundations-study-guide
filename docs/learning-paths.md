@@ -1,5 +1,7 @@
 # Choose a learning path
 
+[Choose a mixed round](../practice/questions.md#mixed-rounds) or [pair it with a hands-on task](../practice/README.md#five-mixed-practice-rounds). Each round includes one question from every chapter.
+
 [Main directory](../CONTENTS.md) · [Keyword finder](topic-finder.md)
 
 Pick one route for the session. Read the explanation, predict an outcome, try the task, and explain the result before moving on.

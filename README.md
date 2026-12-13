@@ -34,6 +34,8 @@ This repo shares that approach and gives other people exercises to try. The labs
 
 ## Run the practice questions
 
+[Choose a mixed round](practice/questions.md#mixed-rounds) or [pair it with a hands-on task](practice/README.md#five-mixed-practice-rounds). Each round includes one question from every chapter.
+
 Install Python 3.11 or newer. Clone or download this repository and open a terminal in its folder. No extra Python packages are required.
 
 ```sh
