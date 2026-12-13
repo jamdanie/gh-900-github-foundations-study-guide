@@ -42,6 +42,12 @@ Explore an open-source learning tool listed in the [visual resource guide](../do
 
 ## Practice and review
 
+Browser questions in round order — [GHF-019](../practice/questions.md#ghf-019--community) · [GHF-020](../practice/questions.md#ghf-020--community) · [GHF-021](../practice/questions.md#ghf-021--community) · [GHF-034](../practice/questions.md#ghf-034--community) · [GHF-035](../practice/questions.md#ghf-035--community)
+
+[Try it — Contribution route](../practice/decision-rounds/community.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::community`
+
+How would the contribution process change inside a private organization?
+
 Describe a documentation contribution you could make without claiming you already completed it. Explain how you would keep the change focused and verify the result.
 
 From the repository root, use `python scripts/quiz.py --domain community` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

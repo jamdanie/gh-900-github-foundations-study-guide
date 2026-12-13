@@ -42,6 +42,12 @@ Open a workflow run and locate its commit, job, and step output. Predict what th
 
 ## Practice and review
 
+Browser questions in round order — [GHF-010](../practice/questions.md#ghf-010--modern) · [GHF-011](../practice/questions.md#ghf-011--modern) · [GHF-012](../practice/questions.md#ghf-012--modern) · [GHF-028](../practice/questions.md#ghf-028--modern) · [GHF-029](../practice/questions.md#ghf-029--modern)
+
+[Try it — Test evidence](../practice/hands-on-challenges/06-ai-teach-back.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::modern`
+
+What would show that a suggested test actually ran?
+
 Identify the event, job, runner, and steps in this repository's checks workflow. Explain which result would support saying the tests passed.
 
 From the repository root, use `python scripts/quiz.py --domain modern` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

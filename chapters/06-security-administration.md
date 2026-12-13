@@ -43,6 +43,12 @@ Use fictional requests: one person needs to read documentation and another needs
 
 ## Practice and review
 
+Browser questions in round order — [GHF-016](../practice/questions.md#ghf-016--security) · [GHF-017](../practice/questions.md#ghf-017--security) · [GHF-018](../practice/questions.md#ghf-018--security) · [GHF-032](../practice/questions.md#ghf-032--security) · [GHF-033](../practice/questions.md#ghf-033--security)
+
+[Try it — Access scope](../practice/decision-rounds/security.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::security`
+
+Which requested permissions can you remove while still completing the task?
+
 Explain why an exposed token needs to be revoked or rotated even after its visible text is deleted. Then explain why giving someone Admin access is not a routine fix for every access problem.
 
 From the repository root, use `python scripts/quiz.py --domain security` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

@@ -42,6 +42,12 @@ Draw a small file map of your own sandbox. Beside README, CONTRIBUTING, and SECU
 
 ## Practice and review
 
+Browser questions in round order — [GHF-004](../practice/questions.md#ghf-004--repositories) · [GHF-005](../practice/questions.md#ghf-005--repositories) · [GHF-006](../practice/questions.md#ghf-006--repositories) · [GHF-024](../practice/questions.md#ghf-024--repositories) · [GHF-025](../practice/questions.md#ghf-025--repositories)
+
+[Try it — Starting files](../practice/github-missions/01-fork-or-template.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::repositories`
+
+What changes if you plan to send your correction upstream?
+
 Choose the file you would read before reporting a vulnerability. Explain why opening a public issue is not automatically the right first step.
 
 From the repository root, use `python scripts/quiz.py --domain repositories` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

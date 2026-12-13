@@ -43,6 +43,12 @@ Use [lab 13](../labs/13-observation-to-pull-request.md) to turn a Git exercise o
 
 ## Practice and review
 
+Browser questions in round order — [GHF-007](../practice/questions.md#ghf-007--collaboration) · [GHF-008](../practice/questions.md#ghf-008--collaboration) · [GHF-009](../practice/questions.md#ghf-009--collaboration) · [GHF-026](../practice/questions.md#ghf-026--collaboration) · [GHF-027](../practice/questions.md#ghf-027--collaboration)
+
+[Try it — Review feedback](../practice/visual-drills/04-match-review-feedback.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::collaboration`
+
+Which line should change before the reviewer checks again?
+
 Explain what you would do if a reviewer requested one more example in an open PR. Describe which branch you would edit and which check result you would inspect.
 
 From the repository root, use `python scripts/quiz.py --domain collaboration` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

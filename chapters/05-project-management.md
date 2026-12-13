@@ -41,6 +41,12 @@ Add your chosen practice tasks to a sandbox Project. Display the same items as a
 
 ## Practice and review
 
+Browser questions in round order — [GHF-013](../practice/questions.md#ghf-013--projects) · [GHF-014](../practice/questions.md#ghf-014--projects) · [GHF-015](../practice/questions.md#ghf-015--projects) · [GHF-030](../practice/questions.md#ghf-030--projects) · [GHF-031](../practice/questions.md#ghf-031--projects)
+
+[Try it — Project views](../practice/github-missions/03-read-a-filtered-board.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::projects`
+
+Which filter hides the item after its status changes?
+
 Choose an iteration for recurring study periods and a date field for one planned finish date. Explain what information each stores and what a roadmap helps you see.
 
 From the repository root, use `python scripts/quiz.py --domain projects` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).

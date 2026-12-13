@@ -32,3 +32,37 @@ class ContentTests(unittest.TestCase):
             self.assertTrue(any('duplicate' in e for e in validate_deck(path, 2)))
             path.write_text('Question\tAnswer\n', encoding='utf-8')
             self.assertTrue(validate_deck(path, 2, True))
+
+
+class StudyRouteTests(unittest.TestCase):
+    def test_browser_rounds_match_cli_selection(self):
+        import json
+        import re
+        from scripts.quiz import ROOT, mixed_round
+        bank = json.loads((ROOT / 'practice/questions.json').read_text(encoding='utf-8'))
+        page = (ROOT / 'practice/questions.md').read_text(encoding='utf-8')
+        rows = [line for line in page.splitlines() if line.startswith('| ') and '[GHF-' in line]
+        self.assertEqual(len(rows), 5)
+        for number, row in enumerate(rows, 1):
+            self.assertTrue(row.startswith(f'| {number} |'))
+            targets = re.findall(r'\[(GHF-\d+)\]\(#([^)]+)\)', row)
+            expected = [(q['id'], q['id'].lower() + '--' + q['domain'])
+                        for q in mixed_round(bank, number)]
+            self.assertEqual(targets, expected)
+
+    def test_chapter_questions_and_deck_tags_match_domain(self):
+        import csv
+        import json
+        import re
+        from scripts.quiz import ROOT, REVIEW_GUIDES
+        bank = json.loads((ROOT / 'practice/questions.json').read_text(encoding='utf-8'))
+        with (ROOT / 'practice/anki.tsv').open(encoding='utf-8', newline='') as stream:
+            cards = list(csv.DictReader(stream, delimiter='\t'))
+        for domain, guide in REVIEW_GUIDES.items():
+            page = (ROOT / guide).read_text(encoding='utf-8')
+            targets = re.findall(r'questions\.md#(ghf-\d+--\w+)', page)
+            expected = [q['id'].lower() + '--' + domain for q in bank if q['domain'] == domain]
+            self.assertCountEqual(targets, expected)
+            tag = 'gh900::' + domain
+            self.assertIn(f'`{tag}`', page)
+            self.assertEqual(sum(tag in card['Tags'].split() for card in cards), len(expected))

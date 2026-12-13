@@ -1,5 +1,7 @@
 # Chapter directory
 
+[Choose a mixed round](../practice/questions.md#mixed-rounds) or [pair it with a hands-on task](../practice/README.md#five-mixed-practice-rounds). Each round includes one question from every chapter.
+
 [Main directory](../CONTENTS.md) · [Keyword finder](../docs/topic-finder.md)
 
 Read in order if you are new. If you know your weak topic, use the keywords to jump into its chapter. Each chapter moves from terms to an example, practice, and a decision check.

@@ -43,6 +43,12 @@ Use [Learn Git Branching or Oh My Git!](../docs/visual-learning-resources.md) wi
 
 ## Practice and review
 
+Browser questions in round order — [GHF-001](../practice/questions.md#ghf-001--basics) · [GHF-002](../practice/questions.md#ghf-002--basics) · [GHF-003](../practice/questions.md#ghf-003--basics) · [GHF-022](../practice/questions.md#ghf-022--basics) · [GHF-023](../practice/questions.md#ghf-023--basics)
+
+[Try it — Local copies](../practice/remote-lab/README.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::basics`
+
+After a push, which copy still needs to fetch?
+
 Explain why a new local commit may not appear on GitHub. Then describe how you would check the branch and remote before trying another command.
 
 From the repository root, use `python scripts/quiz.py --domain basics` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
