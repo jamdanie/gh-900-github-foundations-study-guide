@@ -54,6 +54,27 @@ Open a real run and identify its commit, job, and step result. State which part 
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### Find the first useful failure
+
+A fictional run shows these results.
+
+| Step | Outcome |
+| --- | --- |
+| Check out files | Passed |
+| Run tests | Failed because expected Done differed from actual Todo |
+| Check links | Skipped |
+
+A teammate recommends rewriting all the links. What would you inspect first? What can you conclude about the links?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Open the **failed assertion** and compare the expected behavior with the function that maps the state. A skipped link check has no verdict. After resolving the mismatch, run the tests and link check separately so each produces evidence.
+
+If the tests instead passed and the link step named a missing target, inspect the referring file, its relative path and capitalization. The first failing step changes the investigation.
+
+</details>
+
+[Try the related exercise or reference](../../labs/02-environments-and-actions.md) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/actions-in-plain-language.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.

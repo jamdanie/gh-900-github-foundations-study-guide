@@ -54,6 +54,21 @@ Use a sandbox Project to compare two views of the same items. Explain which fiel
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### Why does an empty board still have work?
+
+Use the four-row mission table. The view selects design items in Todo. A teammate sees no cards and concludes that the design task was deleted. Which single change to the view would locate it without editing any task?
+
+Then predict the result if the banner moves from Done to Todo while the original filter remains active.
+
+<details>
+<summary>Check your reasoning</summary>
+
+Remove the **Status condition** and keep the design label. Add banner should appear with its original Done status. The earlier combination required both fields to match.
+
+If the banner moves to Todo, it matches both original conditions and appears in the original view. Clearing a filter changes what you see. Moving a card changes the underlying item. You can practice the empty view in the offline game.
+
+</details>
+
+[Try the related exercise or reference](../github-missions/03-read-a-filtered-board.md#play-offline) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/common-decisions.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.
