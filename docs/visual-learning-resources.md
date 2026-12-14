@@ -1,5 +1,7 @@
 # Visual and game-based learning resources
 
+[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
+
 [Table of contents](../CONTENTS.md)
 
 Publisher pages and course repository links reviewed December 9, 2026. Start with the free Git resources for GH-900. The Steam games below are optional ways to explore infrastructure; buying them is not necessary for this guide.

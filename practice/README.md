@@ -1,5 +1,7 @@
 # Practice guide
 
+[Play the five-case staging game](staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
+
 [Main contents](../CONTENTS.md) · [Keyword finder](../docs/topic-finder.md) · [Review log](review-log.md)
 
 Choose one format for a session. Explain your answer before reading the solution, then try a changed situation. These are original exercises, not recalled exam questions.
@@ -52,7 +54,7 @@ Use `py` or `python3` if needed. No packages need installing. Enter A, B, C, or 
 
 The program explains every option and prints results by domain plus missed IDs. It also prints chapter paths for domains you missed, ordered by the number missed. These paths are relative to the repository root; open the matching chapter locally or through the chapter directory. A perfect or unanswered session produces no remediation list. Copy those IDs into `--ids` for a later session. `--retry-missed` repeats only your missed questions once, after you complete the first round, with a separate score. Quitting skips that round. Seeing the same answer again is recall practice, not independent evidence of readiness.
 
-Domain values: `basics`, `repositories`, `collaboration`, `modern`, `projects`, `security`, `community`. You can combine IDs and a domain; a selection with no matches reports an error. `--limit` must be positive. Shuffle changes question order, not choice letters. Nothing is saved or uploaded.
+Domain values: `basics`, `repositories`, `collaboration`, `modern`, `projects`, `security`, `community`. You can combine IDs and a domain; a selection with no matches reports an error. `--limit` must be positive. Use `--shuffle` for question order and `--shuffle-choices` for answer positions. Combine them for both. The retry draws a fresh order when choice shuffling is enabled, so a letter can change or stay the same by chance. Compare the answer text with the browser guide or Anki, where letters stay fixed. Nothing is saved or uploaded.
 
 The bank contains five questions per domain, 35 total. It is not weighted like the exam. For browser reading, use [questions and explanations](questions.md).
 

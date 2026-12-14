@@ -1,5 +1,7 @@
 # Chapter 1: Git and GitHub basics
 
+[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
+
 [Table of contents](../CONTENTS.md) · [Next chapter](02-repositories.md)
 
 Git records file versions. GitHub hosts repositories and provides collaboration tools. Begin by explaining where a change exists: in your working files, in the staging area, in a local commit, or on GitHub.

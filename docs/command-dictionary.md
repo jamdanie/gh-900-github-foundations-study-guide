@@ -1,5 +1,7 @@
 # Git and GitHub command dictionary
 
+[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
+
 Run Git commands in a terminal opened inside your repository. They work with the same local files that your editor displays. A Git command changes or inspects version control; a Copilot slash command asks an AI assistant to do something in chat.
 
 ## Choose the right input box
