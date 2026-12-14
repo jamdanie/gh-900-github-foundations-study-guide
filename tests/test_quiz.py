@@ -117,3 +117,33 @@ class MixedRoundTests(unittest.TestCase):
         self.assertIn("Result: 6/7", run.stdout)
         self.assertIn("Result: 1/1", run.stdout)
         self.assertEqual(run.stdout.count("GHF-001 [basics]"), 2)
+
+
+class ChoiceShuffleTests(unittest.TestCase):
+    def test_all_permutations_preserve_answers_and_explanations(self):
+        from itertools import permutations
+        from unittest.mock import patch
+        from scripts.quiz import shuffle_choices
+        original = copy.deepcopy(QUESTIONS)
+        for order in permutations("ABCD"):
+            with patch("scripts.quiz.random.shuffle", lambda items: items.__setitem__(slice(None), order)):
+                for q in QUESTIONS:
+                    shown = shuffle_choices(q)
+                    self.assertEqual(shown["options"][shown["answer"]], q["options"][q["answer"]])
+                    for letter, old in zip("ABCD", order):
+                        self.assertEqual(shown["options"][letter], q["options"][old])
+                        self.assertEqual(shown["explanations"][letter], q["explanations"][old])
+        self.assertEqual(QUESTIONS, original)
+
+    def test_retry_scores_the_new_letter(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from unittest.mock import patch
+        from scripts.quiz import main
+        orders = iter(["ABCD", "BACD"])
+        output = StringIO()
+        with patch("scripts.quiz.random.shuffle", lambda a: a.__setitem__(slice(None), next(orders))), \
+                patch("builtins.input", side_effect=["A", "A"]), redirect_stdout(output):
+            main(["--ids", "GHF-001", "--shuffle-choices", "--retry-missed"])
+        self.assertIn("Result: 0/1", output.getvalue())
+        self.assertIn("Result: 1/1", output.getvalue())

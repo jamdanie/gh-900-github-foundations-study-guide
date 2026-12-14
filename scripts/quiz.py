@@ -45,6 +45,19 @@ def mixed_round(questions, number):
     return [group[number - 1] for group in groups.values()]
 
 
+def shuffle_choices(question):
+    """Keep each explanation paired with its answer text after relabeling."""
+    order = list("ABCD")
+    random.shuffle(order)
+    mapping = dict(zip("ABCD", order))
+    return {
+        **question,
+        "answer": next(new for new, old in mapping.items() if old == question["answer"]),
+        **{field: {new: question[field][old] for new, old in mapping.items()}
+           for field in ("options", "explanations")},
+    }
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--round", type=int, choices=range(1, 6),
@@ -52,6 +65,8 @@ def main(argv=None):
     parser.add_argument("--domain", choices=DOMAINS)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--shuffle", action="store_true")
+    parser.add_argument("--shuffle-choices", action="store_true",
+                        help="Randomize answer positions, including on a retry")
     parser.add_argument("--ids", nargs="+", help="Practice specific question IDs printed after a session")
     parser.add_argument("--retry-missed", action="store_true", help="Repeat missed questions once after the first round")
     args = parser.parse_args(argv)
@@ -79,6 +94,8 @@ def main(argv=None):
     results = defaultdict(lambda: [0, 0])
     print("Original learning checks, not actual exam questions. Q quits.")
     for question in selected:
+        if args.shuffle_choices:
+            question = shuffle_choices(question)
         print(f"\n{question['id']} [{question['domain']}] {question['question']}")
         for key, value in question["options"].items():
             print(f"{key}. {value}")
@@ -121,7 +138,8 @@ def main(argv=None):
         print("Review later: python scripts/quiz.py --ids " + " ".join(missed))
         if args.retry_missed and not quit_early:
             print("\nReview round: repeated questions, scored separately from your first attempt.")
-            main(["--ids", *missed])
+            flags = ["--shuffle-choices"] if args.shuffle_choices else []
+            main([*flags, "--ids", *missed])
 
 
 if __name__ == "__main__":

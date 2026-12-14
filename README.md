@@ -42,7 +42,7 @@ Install Python 3.11 or newer. Clone or download this repository and open a termi
 
 ```sh
 python scripts/quiz.py --domain basics
-python scripts/quiz.py --shuffle --limit 10 --retry-missed
+python scripts/quiz.py --shuffle --shuffle-choices --limit 10 --retry-missed
 python scripts/quiz.py --ids GHF-001 GHF-002
 ```
 
