@@ -8,6 +8,8 @@ This review checked published descriptions and access information, not installed
 
 ## Pick a resource by the task
 
+Start with the [offline board game](../practice/github-missions/03-read-a-filtered-board.md#play-offline) if you have Python and want to try Project filters. The four fictional tasks include a rack diagram and a caption correction. Use the table on the same page for the no-install version.
+
 | Resource | Access | What to use it for | What to do afterward |
 | --- | --- | --- | --- |
 | [Learn Git Branching](https://learngitbranching.js.org/) | Free browser simulator; JavaScript required | See commits, branches, and merges change a graph | Explain the graph, then repeat a small task in a disposable local repository |

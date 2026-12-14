@@ -80,6 +80,8 @@ Run `python -m unittest discover -s tests -v` and `python scripts/check_content.
 
 ## Five mixed practice rounds
 
+For a shorter task, [play the offline board game](github-missions/03-read-a-filtered-board.md#play-offline). It uses the data from the third round’s Project exercise and explains each mismatch.
+
 Run `python scripts/quiz.py --round 1 --retry-missed` from the repository root. Each round gives you one question from each of the seven domains. Choose rounds 1 through 5 in order to cover the 35 questions once before retries. You pick the number yourself, so missing a day never skips material. Add `--shuffle` to change the order within a round. Use `--domain`, `--limit`, or `--ids` separately for focused review.
 
 After each round, use the first missed chapter in the summary. If you answered everything correctly, try the challenge below without notes.

@@ -68,6 +68,8 @@ Start with the [practice directory](practice/README.md) to compare formats and f
 The different exercise sets are separate. They are original study material, not recalled exam questions or a comprehensive mock exam.
 
 ## Visual learning and hands-on challenges
+
+- [Play six Project filter rounds offline](practice/github-missions/03-read-a-filtered-board.md#play-offline)
 - [Four GitHub feature missions with a Project dataset and Anki cards](practice/github-missions/README.md)
 - [Six visual reasoning drills with worked answers](practice/visual-drills/README.md)
 - [Free interactive resources and optional Steam games](docs/visual-learning-resources.md)

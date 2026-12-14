@@ -21,6 +21,8 @@ If the issue remains open, inspect the closing keyword, issue number, and merge 
 
 ## Other controls to try
 
+No account available? [Practice filtering offline](../practice/github-missions/03-read-a-filtered-board.md#play-offline) to see which cards each view includes. To check whether an issue actually closes or automation runs, use the live sandbox steps above.
+
 Use a label such as `study` to categorize repository issues. Use a milestone for related issues and PRs with a shared target. Filter a Project view to one domain to make a focused review list. If you add dates, try a roadmap view. Inspect Project insights for a chart of your current items; do not confuse the chart with evidence that you understand the material.
 
 Save a short reply explaining how contributors should report unclear questions and reuse it when appropriate. Adjust issue subscriptions so practice notifications remain useful.
