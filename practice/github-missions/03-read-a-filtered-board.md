@@ -13,6 +13,20 @@ The fictional Project contains these four items. The same data is available as [
 | Fix broken navigation | bug | In progress |
 | Add banner | design | Done |
 
+## Play offline
+
+From the repository root, run the following with Python 3.11 or newer. The game reads the four fictional rows above from the CSV. It works without a GitHub account, network connection, or extra packages.
+
+```sh
+python scripts/board_game.py
+```
+
+For each filter, enter all matching row numbers separated by spaces. Use `none` for an empty view or `q` to quit. The names and fields stay visible in the initial table. If you chose too many rows, the game names the field that excluded each extra item. If you missed a match, it names the missing item.
+
+For example, both documentation rows match the first filter. Enter `1 2` in the standard order. Then try the narrower filter and explain which field changed your answer. Each round earns one point for the exact set. No points are deducted for invalid input.
+
+Replay with `python scripts/board_game.py --shuffle` to change both row numbers and question order. Finish when you can explain an empty result and a multiple-label result. The game models six preset filters on single-label items. It never writes to the CSV or changes a real Project.
+
 ## Predict before filtering
 
 Which items should these Project filters show?
