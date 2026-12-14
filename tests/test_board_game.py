@@ -9,10 +9,10 @@ from scripts.board_game import load_items, play, ROUNDS
 
 
 class BoardGameTests(unittest.TestCase):
-    def session(self, answers, rows=None, rounds=ROUNDS):
+    def session(self, answers, rows=None, rounds=ROUNDS, retry=False):
         output = StringIO()
         with patch("builtins.input", side_effect=answers), redirect_stdout(output):
-            play(rows or load_items(), rounds)
+            play(rows or load_items(), rounds, retry=retry)
         return output.getvalue()
 
     def test_worked_examples_and_empty_view(self):
@@ -40,3 +40,15 @@ class BoardGameTests(unittest.TestCase):
             path.write_text("Title,Label,Status\nMissing status,bug,\n", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "status"):
                 load_items(path)
+
+    def test_review_repeats_only_misses_and_stops_after_one_retry(self):
+        output = self.session(["1 2", "none", "4"], rounds=ROUNDS[:2], retry=True)
+        self.assertIn("Finished. 1/2", output)
+        self.assertIn("Finished. 0/1", output)
+        self.assertEqual(output.count("Review round."), 1)
+        self.assertEqual(output.count("Filter:"), 3)
+
+    def test_quit_and_perfect_sessions_skip_review(self):
+        for answers in (["4", "q"], ["1 2", "2"]):
+            output = self.session(answers, rounds=ROUNDS[:2], retry=True)
+            self.assertNotIn("Review round.", output)

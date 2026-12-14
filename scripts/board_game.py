@@ -36,7 +36,8 @@ def reasons(row, labels, status):
     return exclusions
 
 
-def play(rows, rounds):
+def play(rows, rounds, retry=False):
+    mistakes = []
     print("Pick every visible row. Enter numbers separated by spaces, none, or q.")
     for number, row in enumerate(rows, 1):
         print(f"{number}. {row['Title']} | {row['Label']} | {row['Status']}")
@@ -71,15 +72,22 @@ def play(rows, rounds):
             elif str(i) not in selected and not excluded:
                 print(f"Include {i} ({row['Title']}). It matches every active field.")
                 missed = True
-        if not missed:
+        if missed:
+            mistakes.append((labels, status))
+        else:
             correct += 1
             print("Correct.")
     print(f"Finished. {correct}/{attempted} correct.")
+    if retry and mistakes:
+        print("Review round. Only missed filters count toward this separate score.")
+        play(rows, mistakes)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--shuffle", action="store_true", help="Shuffle rows and filters")
+    parser.add_argument("--retry-missed", action="store_true",
+                        help="Replay missed filters once with a separate score")
     args = parser.parse_args()
     try:
         items = load_items()
@@ -89,4 +97,4 @@ if __name__ == "__main__":
     if args.shuffle:
         random.shuffle(items)
         random.shuffle(rounds)
-    play(items, rounds)
+    play(items, rounds, retry=args.retry_missed)

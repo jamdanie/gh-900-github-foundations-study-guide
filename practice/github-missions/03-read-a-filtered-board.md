@@ -27,6 +27,12 @@ For example, both documentation rows match the first filter. Enter `1 2` in the 
 
 Replay with `python scripts/board_game.py --shuffle` to change both row numbers and question order. Finish when you can explain an empty result and a multiple-label result. The game models six preset filters on single-label items. It never writes to the CSV or changes a real Project.
 
+## Practice missed filters
+
+Run `python scripts/board_game.py --shuffle --retry-missed`. Finish all six filters to replay only the ones you missed. The second score is separate. The rows keep their numbers during the retry, so you can check the same evidence. Quitting ends the session immediately.
+
+If you selected a row that should be hidden, name the field that ruled it out. If you skipped a visible row, explain why every condition matched. Afterward, try the [board evidence drill](../visual-drills/02-read-a-task-board.md) to decide whether a visible item is actually complete.
+
 ## Predict before filtering
 
 Which items should these Project filters show?
