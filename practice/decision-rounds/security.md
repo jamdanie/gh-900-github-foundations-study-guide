@@ -54,6 +54,21 @@ Write a fictional one-repository integration request and list what it actually n
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### Separate a role from a merge rule
+
+A volunteer is responsible for organizing issues in an organization repository. Later the volunteer also needs to push a documentation branch. The default branch requires a pull request and a passing check.
+
+Choose a standard role to investigate at each stage. Does permission to push a branch prove that the volunteer can merge directly into main?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Investigate **Triage** for issue management and **Write** when pushing a branch is part of the job. Verify the exact operation against the role matrix linked in the team lab. The branch requirements still matter for main. A role that lets the volunteer push a working branch does not itself satisfy required checks.
+
+If the second task changes to reading a public guide, there is no reason to grant Write for that task. Reassess any temporary grants after the work ends.
+
+</details>
+
+[Try the related exercise or reference](../../labs/04-team-management.md) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/foundations-reference.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.

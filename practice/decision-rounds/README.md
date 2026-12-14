@@ -18,7 +18,18 @@ Use these seven rounds to practice choosing a feature from a requirement. Each c
 
 Answer without opening the explanation. Give a reason for rejecting each other option, then compare your reasoning. Afterward, complete the small challenge or describe the evidence you would need if you do not have a sandbox available.
 
-For a harder round, change one requirement so the original answer no longer fits. The goal is explaining the decision, not accumulating a score. No result here predicts an exam pass.
+Each round also includes a worked follow-up. Use the links below to practice explaining a decision without answer choices. These seven exercises are separate from the 14 Anki cards.
+
+| What changed? | Try the case |
+| --- | --- |
+| Basics | [Which sentence will be saved?](basics.md#change-the-requirement) |
+| Repositories | [Which file answers the contributor?](repositories.md#change-the-requirement) |
+| Collaboration | [The wrong branch received the fix](collaboration.md#change-the-requirement) |
+| Modern | [Find the first useful failure](modern.md#change-the-requirement) |
+| Projects | [Why does an empty board still have work?](projects.md#change-the-requirement) |
+| Security | [Separate a role from a merge rule](security.md#change-the-requirement) |
+| Community | [Change the audience for a contribution](community.md#change-the-requirement) |
+
 
 ## Anki import
 
