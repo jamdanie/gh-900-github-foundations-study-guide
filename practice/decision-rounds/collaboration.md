@@ -54,6 +54,21 @@ Inspect one thread's subscription control, then search your own repository for a
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### The wrong branch received the fix
+
+The default branch is main. A pull request includes `Closes #12` and merges into a separate preview branch. The author says the task is finished because the pull request shows Merged.
+
+What should you inspect before reporting the issue closed? How would your answer change if the pull request had targeted main?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Inspect the **base branch** and open issue 12 to read its actual state. The closing keyword does not take effect on a pull request targeting a non-default branch. The preview merge only establishes that preview received the change.
+
+For a qualifying merge into main, the closing keyword can close the referenced issue. Confirm the number, issue state and resulting file on main. A bare reference such as “See #12” gives readers context without requesting automatic closure.
+
+</details>
+
+[Try the related exercise or reference](../../docs/foundations-reference.md#repositories-and-collaboration) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/common-decisions.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.

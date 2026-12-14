@@ -54,6 +54,25 @@ Find the contribution instructions in a repository you use. Record one requested
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### Which file answers the contributor?
+
+A reader can install your project but has three unanswered questions. Where should each answer live?
+
+1. Which checks should I run before proposing a change?
+2. Who reviews edits under the documentation directory?
+3. How should I report a suspected security problem privately?
+
+Choose from README, CONTRIBUTING, CODEOWNERS, and SECURITY. Explain what you would do if one is missing.
+
+<details>
+<summary>Check your reasoning</summary>
+
+Start with **CONTRIBUTING** for checks, **CODEOWNERS** for ownership patterns and **SECURITY** for reporting guidance. A README can point readers to all three. Check whether the owner pattern actually matches the path. Required approval also depends on repository rules.
+
+If a security policy is missing, look for the project’s official reporting channel before sharing sensitive details. If the new question is simply how to install the tool, start with the README.
+
+</details>
+
+[Try the related exercise or reference](../../docs/foundations-reference.md#files-and-publishing) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/foundations-reference.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.

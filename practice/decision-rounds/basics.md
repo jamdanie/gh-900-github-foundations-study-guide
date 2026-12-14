@@ -54,6 +54,27 @@ On your sandbox branch, stage one small edit and inspect the staged diff. Explai
 
 ## Change the requirement
 
-Rewrite one question so a different feature becomes appropriate. Explain the changed requirement; do not merely swap the answer letters. Use the [review log](../review-log.md) if the difference remains unclear.
+### Which sentence will be saved?
+
+A fictional editor shows two changes in the same file.
+
+| Place | Text |
+| --- | --- |
+| Last commit | Rack A |
+| Staged copy | Rack A and B |
+| Current editor text, saved to disk | Rack A, B and C |
+
+You run a plain `git commit -m "Update rack list"` without staging again. Predict the committed text and what remains to review.
+
+<details>
+<summary>Check your reasoning</summary>
+
+The commit records **Rack A and B**. The line adding C remains as an unstaged edit. Compare `git show HEAD:report.txt` with `git diff -- report.txt` if you reproduce this using a tracked file named report.txt.
+
+If the goal changes to include C, inspect the working edit, stage the file again and check `git diff --staged` before committing. Saving the editor buffer alone leaves the staged copy unchanged.
+
+</details>
+
+[Try the related exercise or reference](../staging-lab/README.md) · [Record the distinction](../review-log.md)
 
 Reading and sources: [related guide](../../docs/command-dictionary.md) and its linked official documentation. These rounds supplement the main quiz; two questions cannot establish mastery of a domain.
