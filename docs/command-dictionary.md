@@ -1,7 +1,5 @@
 # Git and GitHub command dictionary
 
-[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
-
 Run Git commands in a terminal opened inside your repository. They work with the same local files that your editor displays. A Git command changes or inspects version control; a Copilot slash command asks an AI assistant to do something in chat.
 
 ## Choose the right input box
@@ -86,9 +84,21 @@ New to the sequence? Read [where your Git changes go](git-step-by-step.md) for s
 
 ## Watch staging change one file
 
+[Predict the staged version](../practice/staging-lab/README.md#play-the-staging-game) before checking each result.
+
 The [five-step staging lab](../practice/staging-lab/README.md) follows one file through a first commit, two different edits, short status output, unstaging, and a complete second commit. Its state table lets you predict the result before running each command. Use it when the difference between saved, staged, and committed work is unclear.
 
 ## See push and fetch separately
+
+[Play four turns with real Git](../practice/remote-lab/README.md#play-the-remote-game) or inspect a clean practice clone after fetching.
+
+| Command | Question it answers |
+| --- | --- |
+| `git show HEAD:report.txt` | What did I last commit or check out at this tip? |
+| `git show origin/main:report.txt` | What version of the file did I last learn about on the remote main branch? |
+| `git rev-list --left-right --count HEAD...origin/main` | How many commits are unique to my side (left) and the fetched side (right)? |
+
+Read the counts in order. With **0 1**, your branch can advance one commit. With **1 0**, you already have the incoming history. With **1 1**, follow the [diverged history exercise](../practice/remote-lab/06-explain-the-boundaries.md#bonus-round-when-both-copies-have-new-work) to see why a fast-forward stops.
 
 The [offline remote lab](../practice/remote-lab/README.md) uses two working copies and one shared local repository. Watch a push leave the other working copy unchanged, then fetch and inspect before integrating. It includes a checkpoint table and requires no GitHub login or game purchase.
 
