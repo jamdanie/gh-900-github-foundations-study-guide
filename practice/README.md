@@ -1,7 +1,5 @@
 # Practice guide
 
-[Play the five-case staging game](staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
-
 [Main contents](../CONTENTS.md) · [Keyword finder](../docs/topic-finder.md) · [Review log](review-log.md)
 
 Choose one format for a session. Explain your answer before reading the solution, then try a changed situation. These are original exercises, not recalled exam questions.
@@ -24,6 +22,18 @@ Choose one format for a session. Explain your answer before reading the solution
 | Choose a resource and finish condition | [Learning routes](choose-your-learning-route.md) |
 | Investigate an unexpected result | [Eight troubleshooting challenges](troubleshooting-challenges.md) |
 | Explain what you actually observed | [Learning evidence](learning-evidence.md) |
+
+## Offline games
+
+After downloading the guide, open a terminal in the folder containing `scripts`. Use Python 3.11+ for the games. No GitHub account or paid software is needed.
+
+| What do you want to figure out? | Play | How to check your understanding |
+| --- | --- | --- |
+| Which edit will the next commit save? | [Staging, five cases](staging-lab/README.md#play-the-staging-game) | Explain how one file can have both staged and unstaged edits. |
+| Why does my file look old after a fetch? | [Remote copies, four turns](remote-lab/README.md#play-the-remote-game) · also needs Git 2.28+ | Point to the two different versions the reader can see after fetching. |
+| Why did a task disappear from my board? | [Project filters, six rounds](github-missions/03-read-a-filtered-board.md#play-offline) | Identify the exact filter condition that excluded the row. |
+
+Start with staging if local commits are new to you. Try remote copies next to see how another person gets that commit. Project filters can be played separately. Without Python, use the [remote prediction table](remote-lab/README.md#play-the-remote-game) or work through the [board rows](github-missions/03-read-a-filtered-board.md) by hand.
 
 ## Connected hands-on routes
 
@@ -81,8 +91,6 @@ Explain which requirement changes the decision, use the linked guide or lab, and
 Run `python -m unittest discover -s tests -v` and `python scripts/check_content.py`. The validator covers the JSON question schema, TSV field/count/tag structure, duplicate fronts within each deck, and local inline Markdown links and ATX heading anchors. It skips fenced examples. It is not a general Markdown parser or an external-link/factual checker. Register a new TSV's count and header setting in `DECKS` in the checker.
 
 ## Five mixed practice rounds
-
-For a shorter task, [play the offline board game](github-missions/03-read-a-filtered-board.md#play-offline). It uses the data from the third round’s Project exercise and explains each mismatch.
 
 Run `python scripts/quiz.py --round 1 --retry-missed` from the repository root. Each round gives you one question from each of the seven domains. Choose rounds 1 through 5 in order to cover the 35 questions once before retries. You pick the number yourself, so missing a day never skips material. Add `--shuffle` to change the order within a round. Use `--domain`, `--limit`, or `--ids` separately for focused review.
 

@@ -14,8 +14,9 @@ Use the middle column to choose the question you need answered. For an ordered r
 | Dependencies | Dependencies, dependents, and security alerts | [Read](../docs/insights-and-security-tools.md) |
 | Enterprise Managed Users | Identity-provider-managed accounts versus personal accounts | [Read and practice](foundations-reference.md#managed-account-check) |
 | Environments | Development setup versus deployment settings | [Read](../docs/actions-in-plain-language.md) |
-| Fetch and pull | Downloading history versus integrating it | [Read](../docs/command-dictionary.md) |
+| Fetch and pull | Downloading history versus integrating it | [Compare versions](command-dictionary.md#see-push-and-fetch-separately) · [Play](../practice/remote-lab/README.md#play-the-remote-game) |
 | Fork and template | Contributing back versus starting a separate project | [Read](../docs/common-decisions.md) |
+| Games | Staging, remote copies and board filters | [Choose a game](../practice/README.md#offline-games) |
 | GitHub CLI | gh commands versus git commands | [Read](../docs/command-dictionary.md) |
 | Issues and PRs | Tracking a problem versus proposing a change | [Read](../chapters/03-collaboration.md) |
 | Marketplace | Discovering integrations and reviewing their access | [Read](../labs/05-marketplace-and-ai.md) |

@@ -1,7 +1,5 @@
 # Table of contents
 
-[Play the five-case staging game](practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
-
 [Learning paths](docs/learning-paths.md) · [Chapter directory](chapters/README.md) · [Reference directory](docs/README.md) · [Lab directory](labs/README.md) · [Practice formats](practice/README.md)
 
 Read the chapters in order or jump straight to a weak topic. Each chapter introduces terms, works through a small example, and links to the existing guides and hands-on labs. This is a GH-900 guide with a chapter-based layout, not a CompTIA exam guide.
@@ -70,6 +68,9 @@ Start with the [practice directory](practice/README.md) to compare formats and f
 The different exercise sets are separate. They are original study material, not recalled exam questions or a comprehensive mock exam.
 
 ## Visual learning and hands-on challenges
+
+- [Offline games by skill and setup](practice/README.md#offline-games)
+- [Why a fast-forward can fail even with different files](practice/remote-lab/06-explain-the-boundaries.md#bonus-round-when-both-copies-have-new-work)
 
 - [Play six Project filter rounds offline](practice/github-missions/03-read-a-filtered-board.md#play-offline)
 - [Four GitHub feature missions with a Project dataset and Anki cards](practice/github-missions/README.md)

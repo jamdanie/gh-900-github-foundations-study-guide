@@ -1,7 +1,5 @@
 # Visual and game-based learning resources
 
-[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
-
 [Table of contents](../CONTENTS.md)
 
 Publisher pages and course repository links reviewed December 9, 2026. Start with the free Git resources for GH-900. The Steam games below are optional ways to explore infrastructure; buying them is not necessary for this guide.
@@ -10,7 +8,7 @@ This review checked published descriptions and access information, not installed
 
 ## Pick a resource by the task
 
-Start with the [offline board game](../practice/github-missions/03-read-a-filtered-board.md#play-offline) if you have Python and want to try Project filters. The four fictional tasks include a rack diagram and a caption correction. Use the table on the same page for the no-install version.
+Choose an [offline game](../practice/README.md#offline-games) to practice staging, remote copies or Project filters. For a visual exercise without software, cover the last two columns of the [remote prediction table](../practice/remote-lab/README.md#play-the-remote-game) and reveal one row at a time.
 
 | Resource | Access | What to use it for | What to do afterward |
 | --- | --- | --- | --- |

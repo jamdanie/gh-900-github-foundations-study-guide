@@ -19,6 +19,7 @@ Already studying? Use the [objective checklist](docs/exam-outline.md) to choose 
 | A practical task and its access requirements | [Lab directory](labs/README.md) |
 | Commands, AI prompts, and feature comparisons | [Reference directory](docs/README.md) |
 | Quiz, scenarios, and all five Anki decks | [Practice directory](practice/README.md) |
+| Predict Git changes or filter a Project board | [Three offline games](practice/README.md#offline-games) |
 | Free visual tools and optional Steam games | [Visual resources](docs/visual-learning-resources.md) |
 | Current exam scope and domain weights | [Objective checklist](docs/exam-outline.md) · [Exam map](docs/exam-map.md) |
 
@@ -33,8 +34,6 @@ Every once in a while, I used a follow-along video and had AI guide me through t
 This repo shares that approach and gives other people exercises to try. The labs are reader practice material, not a claim that I completed every exercise here before my exam. Read [my full study approach](docs/my-study-approach.md), then use the [exam outline](docs/exam-outline.md) to choose a section.
 
 ## Run the practice questions
-
-Try the [offline Project board game](practice/github-missions/03-read-a-filtered-board.md#play-offline) for six rounds of filtering practice with feedback on each missed or extra row.
 
 [Choose a mixed round](practice/questions.md#mixed-rounds) or [pair it with a hands-on task](practice/README.md#five-mixed-practice-rounds). Each round includes one question from every chapter.
 
