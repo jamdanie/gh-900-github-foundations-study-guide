@@ -10,9 +10,10 @@ Start in a new empty practice folder outside existing repositories. Use Git 2.28
 git init --bare --initial-branch=main shared.git
 git clone shared.git writer
 cd writer
+git branch --show-current
 ```
 
-The empty-repository warning is expected. In your editor create `report.txt` containing `State: connected`. Save it, then run:
+The empty-repository warning is expected. Check the branch name. If the empty clone started on another branch, run `git branch -m main` inside this new writer folder before committing. In your editor create `report.txt` containing `State: connected`. Save it, then run:
 
 ```sh
 git add report.txt
