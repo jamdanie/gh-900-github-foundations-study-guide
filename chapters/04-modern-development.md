@@ -2,13 +2,32 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](03-collaboration.md) · [Next chapter](05-project-management.md)
 
-Separate the place you edit, the system that executes work, and the assistant that proposes changes. This makes it easier to choose a tool and verify what actually happened.
+[Rack 7](README.md) · Fictional case 4 of 7
 
-Keywords to recognize: Actions, workflow, runner, Codespaces, Copilot.
+## What did the green check prove?
 
-Learning goal: Separate editing, execution, and AI suggestions.
+An AI assistant says the fictional Rack 7 guide is ready. The latest Actions run shows two successful steps.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+- Checkout the repository.
+- Check that each Markdown link points to an existing file.
+
+Would the same run pass if the guide still said Rack 1? What evidence would settle the question?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Yes, if the links still work. The runner checked the file paths. The number is ordinary text. Open the file at the commit the run tested and compare the instruction with the label on the map.
+
+Try asking the assistant, “What claim does this check leave untested? Give me one edit that would slip through.” Compare its answer with the actual workflow steps.
+
+</details>
+
+<details>
+<summary>The workflow checks a list of labels too. What could still be wrong?</summary>
+
+A new step compares the guide with a saved list of rack labels. A pass now supports agreement with that list. If the game changed yesterday, check when the list was last updated. Two outdated files can agree.
+
+</details>
 
 ## Key terms
 
@@ -34,27 +53,24 @@ A slash command in chat is not a Git command in a terminal. Available AI command
 - [Copilot prompts and commands](../docs/copilot-prompts.md)
 - [Editors, Codespaces, and plans](../docs/foundations-reference.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Inspect a real run
 
 Open a workflow run and locate its commit, job, and step output. Predict what the checkout step makes available before reading later logs. Use the [modern development mission](../practice/visual-missions.md) and record only results you observed. [GitHub's interactive courses](../docs/visual-learning-resources.md) provide another route into repository-based practice.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-010](../practice/questions.md#ghf-010--modern) · [GHF-011](../practice/questions.md#ghf-011--modern) · [GHF-012](../practice/questions.md#ghf-012--modern) · [GHF-028](../practice/questions.md#ghf-028--modern) · [GHF-029](../practice/questions.md#ghf-029--modern)
+Quiz questions · [GHF-010](../practice/questions.md#ghf-010--modern) · [GHF-011](../practice/questions.md#ghf-011--modern) · [GHF-012](../practice/questions.md#ghf-012--modern) · [GHF-028](../practice/questions.md#ghf-028--modern) · [GHF-029](../practice/questions.md#ghf-029--modern)
 
-[Try it — Test evidence](../practice/hands-on-challenges/06-ai-teach-back.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::modern`
+[Try it · Test evidence](../practice/hands-on-challenges/06-ai-teach-back.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::modern`
 
 What would show that a suggested test actually ran?
 
 Identify the event, job, runner, and steps in this repository's checks workflow. Explain which result would support saying the tests passed.
 
-From the repository root, use `python scripts/quiz.py --domain modern` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain modern`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Test the decision in a new situation
 
-Open the [modern development decision round](../practice/decision-rounds/modern.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/modern.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](03-collaboration.md) · [Next chapter](05-project-management.md)

@@ -2,13 +2,29 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](05-project-management.md) · [Next chapter](07-community.md)
 
-Ask three separate questions: who is signing in, what they are allowed to do, and which conditions apply to a change. Account authentication, repository permissions, and merge requirements answer different questions.
+[Rack 7](README.md) · Fictional case 6 of 7
 
-Keywords to recognize: 2FA, OAuth, permissions, teams, branch rules.
+## Why is the merge button blocked?
 
-Learning goal: Distinguish identity, access, and change requirements.
+In the fictional Rack 7 project, you signed in, pushed a branch and opened a pull request. The tests passed. The merge box says one approving review is required. A teammate left a comment saying “Looks good.”
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+Which step is missing? Would asking for administrator access help solve the team’s actual problem?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Check the review decision. A friendly comment can be useful feedback, but the rule asks for an approval. Ask an eligible reviewer to read the change and submit an approving review if satisfied. Check the merge box again for any remaining requirements.
+
+Signing in establishes identity. Pushing the branch shows you could write there. Neither tells you whether the target branch’s review rule is satisfied.
+
+</details>
+
+<details>
+<summary>The push itself fails. What would you check first?</summary>
+
+The same person can sign in but can’t push a new branch at all. Check which account Git is using, the destination repository, the person’s access and any applicable branch restrictions. An approving review won’t fix a failed push.
+
+</details>
 
 ## Key terms
 
@@ -35,27 +51,24 @@ A repository role is not the same as an organization owner role. Likewise, a wor
 - [Security tool comparisons](../docs/insights-and-security-tools.md)
 - [Managed users and branch requirements](../docs/common-decisions.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Practice access decisions on paper first
 
 Use fictional requests: one person needs to read documentation and another needs to propose an edit on a repository branch. Explain the appropriate access for each using [the team lab](../labs/04-team-management.md). This mission does not require changing anyone's permissions. Keep credentials out of screenshots and follow the [evidence guide](../practice/learning-evidence.md).
 
 ## Practice and review
 
-Browser questions in round order — [GHF-016](../practice/questions.md#ghf-016--security) · [GHF-017](../practice/questions.md#ghf-017--security) · [GHF-018](../practice/questions.md#ghf-018--security) · [GHF-032](../practice/questions.md#ghf-032--security) · [GHF-033](../practice/questions.md#ghf-033--security)
+Quiz questions · [GHF-016](../practice/questions.md#ghf-016--security) · [GHF-017](../practice/questions.md#ghf-017--security) · [GHF-018](../practice/questions.md#ghf-018--security) · [GHF-032](../practice/questions.md#ghf-032--security) · [GHF-033](../practice/questions.md#ghf-033--security)
 
-[Try it — Access scope](../practice/decision-rounds/security.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::security`
+[Try it · Access scope](../practice/decision-rounds/security.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::security`
 
 Which requested permissions can you remove while still completing the task?
 
 Explain why an exposed token needs to be revoked or rotated even after its visible text is deleted. Then explain why giving someone Admin access is not a routine fix for every access problem.
 
-From the repository root, use `python scripts/quiz.py --domain security` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain security`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Test the decision in a new situation
 
-Open the [security and administration decision round](../practice/decision-rounds/security.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/security.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](05-project-management.md) · [Next chapter](07-community.md)

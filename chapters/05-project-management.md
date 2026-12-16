@@ -2,13 +2,33 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](04-modern-development.md) · [Next chapter](06-security-administration.md)
 
-Use planning tools to answer specific questions: what needs doing, who is responsible, what status it has, and when it is planned. A chart or board is only useful when you understand the data behind it.
+[Rack 7](README.md) · Fictional case 5 of 7
 
-Keywords to recognize: board, table, roadmap, milestone, iteration.
+## Where did the card go?
 
-Learning goal: Track work and define when it is finished.
+The fictional team has three tasks. Your board shows only items assigned to you with status In progress.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+- Correct Rack 7 label | you | In review
+- Check map caption | you | In progress
+- Verify warning | Lee | In progress
+
+Which card is visible? How could you find the missing label correction without creating another issue?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Only Check map caption matches both conditions. Remove the status filter and keep the assignee filter. You should now see both your tasks. Lee’s task stays hidden.
+
+Open the original issue to check whether it’s still open. A Project status and an issue’s open or closed state can change separately. Check the Project’s automation before assuming one changed the other.
+
+</details>
+
+<details>
+<summary>The team wants to plan around Friday. Which view would you open?</summary>
+
+The team needs to see whether the label correction will finish before Friday. Add or inspect the scheduled dates and use a roadmap. A board grouped by status alone can’t tell you when a task is due.
+
+</details>
 
 ## Key terms
 
@@ -33,27 +53,24 @@ Project status and issue state are distinct. Check configured automation before 
 - [Dates and timelines lab](../labs/08-timeline-and-file-maintenance.md)
 - [Milestones, iterations, and searches](../docs/common-decisions.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Use one dataset in two views
 
 Add your chosen practice tasks to a sandbox Project. Display the same items as a board and a table, then explain which question each view answers more easily. Track the [hands-on missions](../practice/visual-missions.md) if you need task ideas. Inspect the linked issue state before assuming that moving its card closed it.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-013](../practice/questions.md#ghf-013--projects) · [GHF-014](../practice/questions.md#ghf-014--projects) · [GHF-015](../practice/questions.md#ghf-015--projects) · [GHF-030](../practice/questions.md#ghf-030--projects) · [GHF-031](../practice/questions.md#ghf-031--projects)
+Quiz questions · [GHF-013](../practice/questions.md#ghf-013--projects) · [GHF-014](../practice/questions.md#ghf-014--projects) · [GHF-015](../practice/questions.md#ghf-015--projects) · [GHF-030](../practice/questions.md#ghf-030--projects) · [GHF-031](../practice/questions.md#ghf-031--projects)
 
-[Try it — Project views](../practice/github-missions/03-read-a-filtered-board.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::projects`
+[Try it · Project views](../practice/github-missions/03-read-a-filtered-board.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::projects`
 
 Which filter hides the item after its status changes?
 
 Choose an iteration for recurring study periods and a date field for one planned finish date. Explain what information each stores and what a roadmap helps you see.
 
-From the repository root, use `python scripts/quiz.py --domain projects` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain projects`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Test the decision in a new situation
 
-Open the [project management decision round](../practice/decision-rounds/projects.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/projects.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](04-modern-development.md) · [Next chapter](06-security-administration.md)
