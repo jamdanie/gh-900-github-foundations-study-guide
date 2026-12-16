@@ -1,16 +1,30 @@
 # Chapter 1: Git and GitHub basics
 
-[Play the five-case staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict what Git will report after you save, stage, and edit the same file again.
-
 [Table of contents](../CONTENTS.md) · [Next chapter](02-repositories.md)
 
-Git records file versions. GitHub hosts repositories and provides collaboration tools. Begin by explaining where a change exists: in your working files, in the staging area, in a local commit, or on GitHub.
+[Rack 7](README.md) · Fictional case 1 of 7
 
-Keywords to recognize: commit, branch, index, staging, push, fetch.
+## Which version did you commit?
 
-Learning goal: Explain where changes are saved.
+In a fictional data-center game, the screen says **Rack 7**. The team guide says **Rack 1**. You fix the number in `guide.md`, run `git add guide.md`, then add a sentence about a blinking light and save again.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+You want to share just the number correction. If you run a plain `git commit` now, will the sentence go with it? How could you check first?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Only the number correction goes in. Git took a copy of the file when you staged it. Saving another edit left a newer version in your working folder.
+
+Run `git diff --staged -- guide.md` to see the number change and `git diff -- guide.md` to see the sentence waiting outside the commit. After committing, the sentence should still show up in the second comparison.
+
+</details>
+
+<details>
+<summary>You stage the file a second time. Which edits will go into the commit?</summary>
+
+Run `git add guide.md` again before committing. Now both edits are staged. To select just one, unstage with `git restore --staged -- guide.md` in this existing repository, then use `git add -p guide.md` to pick separate chunks. If the edits appear together, split the chunk if Git offers that option or edit a saved copy and stage only the correction.
+
+</details>
 
 ## Key terms
 
@@ -37,27 +51,26 @@ Saving and committing both preserve something, but they preserve different thing
 - [Git in your editor](../labs/01-git-and-editors.md)
 - [Markdown practice](../labs/07-markdown-and-triage.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Visual branch practice
+
+[Play the staging game](../practice/staging-lab/README.md#play-the-staging-game) to predict which version goes into each commit.
 
 Use [Learn Git Branching or Oh My Git!](../docs/visual-learning-resources.md) with [lab 11](../labs/11-visual-git-challenge.md). Predict the change before clicking or typing. Then use [lab 12](../labs/12-read-a-local-history.md) to compare a real local history with the [branch diagram](../docs/visual-git-and-github.md). Explain which actions created history and which changed your current position.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-001](../practice/questions.md#ghf-001--basics) · [GHF-002](../practice/questions.md#ghf-002--basics) · [GHF-003](../practice/questions.md#ghf-003--basics) · [GHF-022](../practice/questions.md#ghf-022--basics) · [GHF-023](../practice/questions.md#ghf-023--basics)
+Quiz questions · [GHF-001](../practice/questions.md#ghf-001--basics) · [GHF-002](../practice/questions.md#ghf-002--basics) · [GHF-003](../practice/questions.md#ghf-003--basics) · [GHF-022](../practice/questions.md#ghf-022--basics) · [GHF-023](../practice/questions.md#ghf-023--basics)
 
-[Try it — Local copies](../practice/remote-lab/README.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::basics`
+[Try it · Local copies](../practice/remote-lab/README.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::basics`
 
 After a push, which copy still needs to fetch?
 
 Explain why a new local commit may not appear on GitHub. Then describe how you would check the branch and remote before trying another command.
 
-From the repository root, use `python scripts/quiz.py --domain basics` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain basics`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Test the decision in a new situation
 
-Open the [git and github basics decision round](../practice/decision-rounds/basics.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/basics.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Next chapter](02-repositories.md)

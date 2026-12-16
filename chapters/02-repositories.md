@@ -2,13 +2,29 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](01-git-basics.md) · [Next chapter](03-collaboration.md)
 
-A repository should help a reader understand the project, find its files, and know how to contribute. Start with the purpose of each supporting file before memorizing its name.
+[Rack 7](README.md) · Fictional case 2 of 7
 
-Keywords to recognize: README, license, fork, template, CODEOWNERS.
+## Where does the fix belong?
 
-Learning goal: Find the right file before editing.
+The fictional Rack 7 guide has two copies. The README calls `guide.md` the source. A banner on the polished web page says it’s rebuilt from that file every Friday. The project’s CONTRIBUTING file asks for a screenshot description with corrections.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+Which copy should you edit, and what would you include so someone else can check your work?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Edit `guide.md`. A direct edit to the generated page could disappear on Friday. In the change description, tell the reviewer where to look in the game and what the screen shows. For example, “Open the map and select the blinking rack. Its label reads Rack 7. The guide currently says Rack 1.”
+
+Read the contribution instructions even for a one-character fix. A maintainer can check that description without guessing which screen you saw.
+
+</details>
+
+<details>
+<summary>The source is already correct. Where would you look next?</summary>
+
+The source already says Rack 7. The website still says Rack 1. Compare the published version with the latest source and check the last build before opening a second correction. The old page could simply be waiting for Friday.
+
+</details>
 
 ## Key terms
 
@@ -34,24 +50,21 @@ A file that identifies reviewers and a rule that requires approval are different
 - [Insights and dependencies](../docs/insights-and-security-tools.md)
 - [File maintenance lab](../labs/08-timeline-and-file-maintenance.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Map the repository before editing
 
 Draw a small file map of your own sandbox. Beside README, CONTRIBUTING, and SECURITY, write the question each file answers. If a file is absent, record that accurately instead of inventing its contents. Use the [repository mission](../practice/visual-missions.md) to check whether another reader could find the right instructions.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-004](../practice/questions.md#ghf-004--repositories) · [GHF-005](../practice/questions.md#ghf-005--repositories) · [GHF-006](../practice/questions.md#ghf-006--repositories) · [GHF-024](../practice/questions.md#ghf-024--repositories) · [GHF-025](../practice/questions.md#ghf-025--repositories)
+Quiz questions · [GHF-004](../practice/questions.md#ghf-004--repositories) · [GHF-005](../practice/questions.md#ghf-005--repositories) · [GHF-006](../practice/questions.md#ghf-006--repositories) · [GHF-024](../practice/questions.md#ghf-024--repositories) · [GHF-025](../practice/questions.md#ghf-025--repositories)
 
-[Try it — Starting files](../practice/github-missions/01-fork-or-template.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::repositories`
+[Try it · Starting files](../practice/github-missions/01-fork-or-template.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::repositories`
 
 What changes if you plan to send your correction upstream?
 
 Choose the file you would read before reporting a vulnerability. Explain why opening a public issue is not automatically the right first step.
 
-From the repository root, use `python scripts/quiz.py --domain repositories` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain repositories`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Follow-up: what should the reader receive?
 
@@ -59,6 +72,6 @@ Compare a current README with a tagged version and release notes using [tags and
 
 ## Test the decision in a new situation
 
-Open the [working with repositories decision round](../practice/decision-rounds/repositories.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/repositories.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](01-git-basics.md) · [Next chapter](03-collaboration.md)

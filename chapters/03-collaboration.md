@@ -2,13 +2,32 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](02-repositories.md) · [Next chapter](04-modern-development.md)
 
-Choose a collaboration tool based on what you are trying to do. Describing a problem, discussing an idea, and proposing a file change are related activities with different outputs.
+[Rack 7](README.md) · Fictional case 3 of 7
 
-Keywords to recognize: issue, pull request, diff, review, conflict.
+## Would you approve this one-line fix?
 
-Learning goal: Propose and review a focused change.
+A teammate submits this change to the fictional game guide. Your issue asked for the label to match the map. All automated checks passed.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+- Before: Select Rack 1 to see the warning.
+- After: Select Rack 7 to clear the warning.
+
+You’ve seen the warning appear when selecting Rack 7. What would you write in the pull request review?
+
+<details>
+<summary>Check your reasoning</summary>
+
+“The rack number matches the map. When I select Rack 7, the warning appears. Could we keep ‘to see the warning’ and change just the number?”
+
+The edit changed two things. A check for broken links could pass either sentence. In **Files changed**, compare the new wording with the issue. Ask the author to update the same branch, then read the latest diff and check its results.
+
+</details>
+
+<details>
+<summary>Another player finds the button that clears the warning. Does it belong in this fix?</summary>
+
+A second player confirms the warning clears only after pressing Acknowledge. Keep the label correction small. If the guide needs a separate dismissal step, describe the exact action and check it independently.
+
+</details>
 
 ## Key terms
 
@@ -35,24 +54,21 @@ Opening a PR does not merge it. A draft cannot merge until it is ready, and appl
 - [PR review lab](../labs/10-review-a-pull-request.md)
 - [Merge-conflict lab](../labs/09-merge-conflicts.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Turn an observation into a PR
 
 Use [lab 13](../labs/13-observation-to-pull-request.md) to turn a Git exercise or game observation into an issue and a reviewed note. Check the destination repository before opening the PR. The [review diagram](../docs/visual-git-and-github.md) helps separate correct content from satisfied merge requirements.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-007](../practice/questions.md#ghf-007--collaboration) · [GHF-008](../practice/questions.md#ghf-008--collaboration) · [GHF-009](../practice/questions.md#ghf-009--collaboration) · [GHF-026](../practice/questions.md#ghf-026--collaboration) · [GHF-027](../practice/questions.md#ghf-027--collaboration)
+Quiz questions · [GHF-007](../practice/questions.md#ghf-007--collaboration) · [GHF-008](../practice/questions.md#ghf-008--collaboration) · [GHF-009](../practice/questions.md#ghf-009--collaboration) · [GHF-026](../practice/questions.md#ghf-026--collaboration) · [GHF-027](../practice/questions.md#ghf-027--collaboration)
 
-[Try it — Review feedback](../practice/visual-drills/04-match-review-feedback.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::collaboration`
+[Try it · Review feedback](../practice/visual-drills/04-match-review-feedback.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::collaboration`
 
 Which line should change before the reviewer checks again?
 
 Explain what you would do if a reviewer requested one more example in an open PR. Describe which branch you would edit and which check result you would inspect.
 
-From the repository root, use `python scripts/quiz.py --domain collaboration` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain collaboration`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Follow-up: review a diagram and its claim
 
@@ -60,6 +76,6 @@ Complete [lab 14](../labs/14-explain-with-a-diagram.md), then try the [simulatio
 
 ## Test the decision in a new situation
 
-Open the [collaboration decision round](../practice/decision-rounds/collaboration.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/collaboration.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](02-repositories.md) · [Next chapter](04-modern-development.md)
