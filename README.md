@@ -1,6 +1,8 @@
 # GH-900 GitHub Foundations study guide
 
-Free study notes, hands-on labs, command references, Anki cards, and original practice questions.
+The map says Rack 7. The guide says Rack 1. You fix one digit, the checks pass, and a teammate spots a new mistake. Can you find it in [the one-line review](chapters/03-collaboration.md)?
+
+That’s one scene from [Rack 7](chapters/README.md#rack-7), a fictional walkthrough of all seven chapters. Try it in your browser for free. The labs, command references, Anki cards and practice questions are here when you want to go deeper.
 
 ## Start here
 

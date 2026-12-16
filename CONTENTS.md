@@ -2,7 +2,7 @@
 
 [Learning paths](docs/learning-paths.md) · [Chapter directory](chapters/README.md) · [Reference directory](docs/README.md) · [Lab directory](labs/README.md) · [Practice formats](practice/README.md)
 
-Read the chapters in order or jump straight to a weak topic. Each chapter introduces terms, works through a small example, and links to the existing guides and hands-on labs. This is a GH-900 guide with a chapter-based layout, not a CompTIA exam guide.
+For a guided read, [follow the Rack 7 correction](chapters/README.md#rack-7) from a local edit to a published guide. For a quick refresher, choose a topic below and go straight to its practice questions.
 
 The seven chapter groups follow the [official GH-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900), checked December 9, 2026. See the [exam map](docs/exam-map.md) for weighting and the [objective checklist](docs/exam-outline.md) for detailed coverage.
 
