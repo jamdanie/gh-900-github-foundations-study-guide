@@ -8,6 +8,7 @@ Choose one format for a session. Explain your answer before reading the solution
 
 | Goal | Open |
 | --- | --- |
+| Follow one fix through all seven chapters | [Rack 7 in the browser](../chapters/README.md#rack-7) or [play offline](#play-rack-7) |
 | Learn the first steps | [Eight beginner checks](beginner-checks.md) |
 | Answer one question at a time | [35 browser questions](questions.md) or the CLI below |
 | Compare feature choices | [Seven decision rounds](decision-rounds/README.md), 14 questions |
@@ -22,6 +23,18 @@ Choose one format for a session. Explain your answer before reading the solution
 | Choose a resource and finish condition | [Learning routes](choose-your-learning-route.md) |
 | Investigate an unexpected result | [Eight troubleshooting challenges](troubleshooting-challenges.md) |
 | Explain what you actually observed | [Learning evidence](learning-evidence.md) |
+
+## Play Rack 7
+
+Use the [chapter pages](../chapters/README.md#rack-7) on a phone or run the same cases in a terminal. For the terminal version, download the whole guide and open its top folder. Use Python 3.11 or newer. On Windows you can substitute `py` for `python`.
+
+```sh
+python scripts/rack7.py
+```
+
+Say your answer aloud before pressing Enter. Read the explanation, then try the changed question. Choose **Y** if you can explain both decisions or **R** to revisit the case. **Q** stops and prints a command for marked and unfinished cases. Copy that command into your notes before closing the terminal. The script stores nothing.
+
+Want a shorter session? Compare a human review, a passing check and a blocked merge with `python scripts/rack7.py 3 4 6`. Afterwards, explain which of those three tells you whether the sentence in the guide is true.
 
 ## Offline games
 
