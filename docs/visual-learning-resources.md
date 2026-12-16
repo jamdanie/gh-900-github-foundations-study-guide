@@ -8,6 +8,8 @@ This review checked published descriptions and access information, not installed
 
 ## Pick a resource by the task
 
+Want to start without a download? Read [the two lines in the Rack 7 review](../chapters/03-collaboration.md). Underline every word that changed. If you have your own game screenshot, try the same exercise with its caption. Which claims can someone verify from that one image?
+
 Choose an [offline game](../practice/README.md#offline-games) to practice staging, remote copies or Project filters. For a visual exercise without software, cover the last two columns of the [remote prediction table](../practice/remote-lab/README.md#play-the-remote-game) and reveal one row at a time.
 
 | Resource | Access | What to use it for | What to do afterward |

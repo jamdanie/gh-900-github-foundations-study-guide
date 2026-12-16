@@ -2,13 +2,29 @@
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](06-security-administration.md)
 
-A useful contribution helps the project and can be small. Clear documentation, a reproducible problem report, or a focused test can give a maintainer something concrete to review.
+[Rack 7](README.md) · Fictional case 7 of 7
 
-Keywords to recognize: open source, InnerSource, Marketplace, Sponsors.
+## What would help the next player?
 
-Learning goal: Choose a useful contribution and follow its guidance.
+The fictional Rack 7 fix is live. A new player says the guide is still wrong. You find an existing issue about an old copy of the map. The player is using a downloaded PDF.
 
-[Chapter directory](README.md) · [Choose a learning path](../docs/learning-paths.md)
+What would you add to the issue so a maintainer can tell whether the fix reached the PDF?
+
+<details>
+<summary>Check your reasoning</summary>
+
+Compare the same step in the current web guide and the download. Record the download link, the edition if visible, the exact step and the wording in each copy. Include only details you actually checked.
+
+For example, if you saw both versions, you could write “The web guide says Rack 7. The PDF linked from that page still says Rack 1 in step two.” That gives the maintainer a specific artifact to inspect before changing the source again.
+
+</details>
+
+<details>
+<summary>Both copies agree. A player wants a video. What would you do first?</summary>
+
+Both copies now agree, but the player wants a video walkthrough. Check the project’s contribution guidance and discussion channels before making a video. A question about a new format needs a different conversation from a report about an outdated download.
+
+</details>
 
 ## Key terms
 
@@ -34,24 +50,21 @@ Starring, watching, and sponsoring have different purposes. Saving a repository 
 - [Forks, templates, and Sponsors](../docs/common-decisions.md)
 - [Free learning resources](../docs/free-resources.md)
 
-The linked guides include product documentation and sources. Use the [official topic outline](../docs/exam-outline.md) for scope; this chapter is a reading route, not a complete replacement for the official objectives.
-
 ## Learn from a project's contribution route
 
 Explore an open-source learning tool listed in the [visual resource guide](../docs/visual-learning-resources.md). Read its contribution guidance and identify one question you would need answered before proposing a change. Write the proposal in your own notes first. Describe a submitted contribution only if you actually submit one; a game completion is not a contribution to its source repository.
 
 ## Practice and review
 
-Browser questions in round order — [GHF-019](../practice/questions.md#ghf-019--community) · [GHF-020](../practice/questions.md#ghf-020--community) · [GHF-021](../practice/questions.md#ghf-021--community) · [GHF-034](../practice/questions.md#ghf-034--community) · [GHF-035](../practice/questions.md#ghf-035--community)
+Quiz questions · [GHF-019](../practice/questions.md#ghf-019--community) · [GHF-020](../practice/questions.md#ghf-020--community) · [GHF-021](../practice/questions.md#ghf-021--community) · [GHF-034](../practice/questions.md#ghf-034--community) · [GHF-035](../practice/questions.md#ghf-035--community)
 
-[Try it — Contribution route](../practice/decision-rounds/community.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::community`
+[Try it · Contribution route](../practice/decision-rounds/community.md) · [Anki import](../practice/README.md#anki-import) · Main deck tag `gh900::community`
 
 How would the contribution process change inside a private organization?
 
 Describe a documentation contribution you could make without claiming you already completed it. Explain how you would keep the change focused and verify the result.
 
-From the repository root, use `python scripts/quiz.py --domain community` for the existing five-question domain sample. The sample is not a readiness prediction. Record what you could explain and what still needs practice in the [review log](../practice/review-log.md).
-
+Run five questions from the guide’s top folder with `python scripts/quiz.py --domain community`. Save a missed idea in your [review log](../practice/review-log.md).
 
 ## Follow-up: make your contribution easy to use
 
@@ -59,6 +72,6 @@ Choose whether a reader needs an overview, detailed documentation, a snippet, or
 
 ## Test the decision in a new situation
 
-Open the [community decision round](../practice/decision-rounds/community.md) for two original questions and a hands-on challenge. Explain why each alternative does not fit, then change one requirement to make a different choice appropriate. The [companion Anki deck](../practice/decision-rounds/README.md) includes these questions with explanations for every option.
+[Try two more scenarios](../practice/decision-rounds/community.md) · [Review the answers in Anki](../practice/decision-rounds/README.md)
 
 [Table of contents](../CONTENTS.md) · [Previous chapter](06-security-administration.md)

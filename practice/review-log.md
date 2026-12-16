@@ -19,6 +19,20 @@ This is a fictional learning example, not a result claimed by the author.
 | Next task | Explain which branch changes after a fast-forward pull in the editor lab |
 | Evidence to record | Commands actually run, relevant output, and the explanation of the result |
 
+## Turn a close call into a better question
+
+Suppose you caught the changed number in [Rack 7](../chapters/03-collaboration.md) but missed the changed verb. Write down the exact words you overlooked. Tomorrow, try this fictional edit without the answer open.
+
+- Original wording: Open the map to view the saved route.
+- New wording: Open the map to save the route.
+
+<details>
+<summary>What would a reviewer need to check?</summary>
+
+The first version assumes a route already exists. The new version promises the map will save one. Ask what action actually saves the route and how the player can tell it worked. A screenshot of a route alone leaves that question open.
+
+</details>
+
 ## Use the result
 
 If you cannot explain the term, read its chapter and define it in your own words. If you can define it but choose the wrong feature, compare two scenarios that differ in one requirement. If you choose correctly but cannot perform the task, use the matching lab and inspect each result.
