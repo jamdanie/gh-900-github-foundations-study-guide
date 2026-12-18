@@ -24,6 +24,8 @@ Visual Studio and Visual Studio Code are different applications. Their Git inter
 | `git status` | Show branch and file state | Check your position before changing anything |
 | `git diff` | Show unstaged edits | Review work before staging |
 | `git diff --staged` | Show staged edits | Review the next commit |
+| `git diff --name-status main..fix-answer` | Compare both branch tips | Which files differ today? |
+| `git diff --name-status main...fix-answer` | Compare the shared starting point to fix-answer | What did the proposed branch change? [Try both comparisons](../labs/15-compare-branches.md) |
 | `git add README.md` | Stage one file | Select what goes into the commit |
 | `git commit -m "Clarify setup"` | Record staged work locally | Save a meaningful change |
 | `git log --oneline -5` | Show five recent commits | Check the recent history |

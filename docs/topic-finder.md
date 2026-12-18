@@ -12,6 +12,7 @@ Use the middle column to choose the question you need answered. For an ordered r
 | Cache and artifact | Reuse dependencies versus retain run output | [Practice](../practice/github-missions/04-artifact-or-cache.md) |
 | Commit | What gets recorded and what remains local | [Read](../docs/git-step-by-step.md) |
 | Dependencies | Dependencies, dependents, and security alerts | [Read](../docs/insights-and-security-tools.md) |
+| Diff | Why a file can look deleted even though the pull request never touched it | [Compare branches locally](../labs/15-compare-branches.md) |
 | Enterprise Managed Users | Identity-provider-managed accounts versus personal accounts | [Read and practice](foundations-reference.md#managed-account-check) |
 | Environments | Development setup versus deployment settings | [Read](../docs/actions-in-plain-language.md) |
 | Fetch and pull | Downloading history versus integrating it | [Compare versions](command-dictionary.md#see-push-and-fetch-separately) · [Play](../practice/remote-lab/README.md#play-the-remote-game) |
