@@ -37,11 +37,25 @@ The same person can sign in but can’t push a new branch at all. Check which ac
 
 ## Worked example
 
-A teammate can sign in successfully but cannot push to a repository. Successful authentication does not grant repository write permission. Inspect the account and applicable repository access before changing unrelated security settings.
+**Two people sign in successfully. Both say they can’t push.**
+
+- Jo has Read access to the organization’s repository and tries to push a new branch there.
+- Lee just pushed a topic branch to the same repository. A rule requires a pull request for changes to `main`, and Lee can’t bypass it.
+
+Would you give both people the same instructions?
+
+<details>
+<summary>Work through each ticket</summary>
+
+Jo needs a permitted way to contribute. If the project allows forks, Jo can push to a personal fork and propose a pull request back to the original. If direct collaboration is required, ask the maintainer to review Jo’s repository role.
+
+Lee already has a branch on the remote. Open a pull request from that branch into `main` and check the remaining review and test requirements.
+
+</details>
 
 ## Where people get confused
 
-A repository role is not the same as an organization owner role. Likewise, a workflow result is not automatically an enforced merge condition. Identify the scope of the setting and the rule that actually applies.
+Signing in establishes identity. The repository role determines what that identity can do, and rules can further restrict a particular branch. Changing two-factor authentication won’t resolve either ticket. Neither task calls for organization ownership.
 
 ## Read and try
 
