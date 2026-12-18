@@ -37,11 +37,24 @@ Both copies now agree, but the player wants a video walkthrough. Check the proje
 
 ## Worked example
 
-You understand a documentation problem in a project you use. Read its contribution instructions, check whether the problem is already tracked, and propose a focused correction. Describe the change and how you checked it so the maintainer can review your work.
+**You found a bug. So did someone else, six months ago.**
+
+An open issue says “The first command fails on Windows.” You try it in PowerShell. In this fictional example, `python --version` fails, but `py --version` prints Python 3.12 and `py scripts/quiz.py --help` opens the help text.
+
+Would you open a second issue? Write the comment you’d want to receive if you maintained the guide.
+
+<details>
+<summary>Compare your comment</summary>
+
+“On Windows in PowerShell, I couldn’t run `python --version`. The launcher worked with `py --version` and reported Python 3.12. From the repository root, `py scripts/quiz.py --help` displayed the quiz options. Could we list `py` as a Windows alternative?”
+
+Add that evidence to the existing issue if it matches. You’ve checked the help screen. You still haven’t played a round. Read the contribution instructions before proposing a small documentation edit.
+
+</details>
 
 ## Where people get confused
 
-Starring, watching, and sponsoring have different purposes. Saving a repository does not send financial support. Finding an integration in Marketplace also does not replace reading its permissions, documentation, and terms before installation.
+Want to hear back about this one issue? Subscribe to its conversation. Star the repository to find it later. Use Watch to choose broader repository notifications. Sponsoring a maintainer is a separate financial decision. If a comment suggests installing a Marketplace app, review its requested permissions and terms before deciding whether you need it.
 
 ## Read and try
 
