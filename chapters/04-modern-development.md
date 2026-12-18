@@ -40,11 +40,27 @@ A new step compares the guide with a saved list of rack labels. A pass now suppo
 
 ## Worked example
 
-You want to correct a typo and then run the project tests. A browser edit may handle the typo, but running tests requires an execution environment such as your local setup or a Codespace. An AI suggestion can explain a command; the output of an actual run is the evidence that the command executed.
+**Your AI assistant suggests `python scripts/quiz.py --retry`. How do you check the flag?**
+
+Open a terminal at the root of this guide. Try these commands with Python 3.11 or newer. On Windows you can use `py`, and on macOS or Linux you may need `python3`.
+
+```sh
+python scripts/quiz.py --help
+python scripts/quiz.py --ids GHF-001 --retry-missed
+```
+
+Give a wrong answer on purpose. What happens to your first score if you get the retry right?
+
+<details>
+<summary>Check the flag and the score</summary>
+
+The documented option is `--retry-missed`. Use the full spelling so your instructions stay clear even if a shorter prefix happens to work. You should see 0/1 for the first attempt and 1/1 for a correct retry. Run it again and answer correctly the first time. There’s nothing to retry.
+
+</details>
 
 ## Where people get confused
 
-A slash command in chat is not a Git command in a terminal. Available AI commands depend on the client. A named deployment environment also does not mean an application was deployed: read the workflow steps and results.
+You can fix the instructions in the browser editor. To see the scores, run Python locally or in a configured Codespace. If a teammate says Actions already tested this, open the job log and look for the retry test. Even a job linked to a deployment environment might only write a summary. Read the steps to see what ran.
 
 ## Read and try
 
