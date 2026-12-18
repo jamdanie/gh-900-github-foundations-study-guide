@@ -44,6 +44,7 @@ The seven chapter groups follow the [official GH-900 study guide](https://learn.
 12. [Read a local commit graph](labs/12-read-a-local-history.md)
 13. [Turn an observation into a reviewed note](labs/13-observation-to-pull-request.md)
 14. [Explain one relationship with a diagram](labs/14-explain-with-a-diagram.md)
+15. [Did my branch delete the schedule?](labs/15-compare-branches.md)
 
 ## Practice and review
 

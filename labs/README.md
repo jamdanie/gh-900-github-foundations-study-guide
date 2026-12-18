@@ -34,3 +34,4 @@ Choose the task you need. Each numbered lab includes setup and a result to inspe
 - [read a local history](12-read-a-local-history.md)
 - [observation to pull request](13-observation-to-pull-request.md)
 - [explain with a diagram](14-explain-with-a-diagram.md)
+- [Did my branch delete the schedule? Compare two-dot and three-dot diffs](15-compare-branches.md)
