@@ -37,11 +37,26 @@ The source already says Rack 7. The website still says Rack 1. Compare the publi
 
 ## Worked example
 
-A reader finds a confusing setup step. The README explains the setup, while CONTRIBUTING explains how to submit a correction. If ownership rules apply to that path, CODEOWNERS can identify the relevant reviewers. Requiring their approval also needs the appropriate repository rule.
+**A new reader gets stuck before the first exercise.**
+
+The fictional README says to open `cards.csv`. The only deck in the folder is `cards.tsv`, and the import instructions say to choose a tab as the separator.
+
+Do you rename the deck or edit the README? What would you check before committing?
+
+<details>
+<summary>Try the import first</summary>
+
+Open the deck as plain text and check how its fields are separated. If the tab-separated file imports correctly and the other instructions already point to it, change the filename in the README. Renaming the deck could break those working instructions.
+
+Read `CONTRIBUTING.md` for the project’s submission process. If `CODEOWNERS` covers the README, look there for the reviewer GitHub can request when the PR is ready.
+
+</details>
 
 ## Where people get confused
 
-A file that identifies reviewers and a rule that requires approval are different. Similarly, public visibility is not a substitute for a license. Read LICENSE for reuse terms instead of assuming every public project allows unrestricted reuse.
+A maintainer asks two different questions. “Who reviews this?” points you to CODEOWNERS. “Can we merge without their approval?” sends you to the rules on the target branch.
+
+Taking the deck to another project? Check the license and any deck-specific terms first. Being able to download the file tells you nothing about permission to redistribute it.
 
 ## Read and try
 
