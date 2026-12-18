@@ -40,11 +40,29 @@ A second player confirms the warning clears only after pressing Acknowledge. Kee
 
 ## Worked example
 
-You notice an unclear definition. Record the problem in an issue, make a correction on a branch, and open a PR. Review Files changed to see the proposed wording and Checks to inspect automation. The issue explains the need; the PR contains the proposed solution.
+**You asked for a clearer score. Did you get one?**
+
+In a fictional quiz, you got four out of five right and answered the missed question correctly on a retry. The issue asks for both scores to be visible. A draft pull request changes the output.
+
+```diff
+- First round: 4/5
++ Final score: 5/5
+```
+
+Write one review comment that gives the author a way to test your suggestion.
+
+<details>
+<summary>Compare review comments</summary>
+
+“Scoring is broken” leaves the author guessing. Try “I missed one question and got it right on retry. Now I see 5/5 and can’t tell how I did on the first attempt. Could we show First round 4/5 and Retry 1/1 on separate lines?”
+
+The issue gives you the expected behavior. **Files changed** shows what the branch proposes. In **Checks**, look for a test that actually covers a missed answer followed by a successful retry.
+
+</details>
 
 ## Where people get confused
 
-Opening a PR does not merge it. A draft cannot merge until it is ready, and applicable requirements still matter. A green check does not establish that the wording is accurate. Also inspect whether the run tested the latest commit.
+A draft is open for feedback. The author still needs to mark it ready for review and meet the branch requirements before merging. If the author pushes a second fix, check which commit the test ran against before relying on the result.
 
 ## Read and try
 
