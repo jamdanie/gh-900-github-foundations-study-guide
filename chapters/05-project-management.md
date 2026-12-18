@@ -41,11 +41,28 @@ The team needs to see whether the label correction will finish before Friday. Ad
 
 ## Worked example
 
-You track three study issues in one Project. A board groups them by status; a table helps compare fields; a roadmap shows scheduling information. You do not need three separate copies of each issue just because you want three views.
+**It’s Thursday. You have time for one task before Friday’s study group.**
+
+| Issue | Status | Target day | Waiting on |
+| --- | --- | --- | --- |
+| Check the answer key | In progress | Thursday | Nothing |
+| Record a walkthrough | In progress | Friday | Corrected answer key |
+| Fix the cover image | Todo | Thursday | Nothing |
+
+The board shows two cards under In progress. Which one would you finish first? Which view makes your reasoning easiest to explain?
+
+<details>
+<summary>Make the call</summary>
+
+Check the key. It’s due today and the recording depends on it. The cover is also due today, so tell the group it needs another volunteer or a new date.
+
+A table puts the deadline and dependency side by side. A board helps you see work by status. For a roadmap, use real date fields for the schedule. You can keep all three views in one Project and edit the same items.
+
+</details>
 
 ## Where people get confused
 
-Project status and issue state are distinct. Check configured automation before assuming Done closes an issue. A completion percentage describes the tracked items, not your exam mastery. You still need to explain and apply the concepts.
+You move the answer key to Done. Is the issue closed? Open it and check. A workflow can connect those two changes. The board alone doesn’t tell you which workflows are enabled.
 
 ## Read and try
 
