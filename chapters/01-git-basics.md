@@ -37,11 +37,33 @@ Run `git add guide.md` again before committing. Now both edits are staged. To se
 
 ## Worked example
 
-You correct a sentence in a local note and save it. The file changed, but no commit exists yet. Stage the note, inspect the staged diff, and commit. That commit is still local until you push. If you instead edit and commit through GitHub's website, the commit is already hosted there.
+**“I saved it. Why do you still see the old line?”**
+
+You're on a call. You can see your corrected sentence in the editor. Your partner refreshes GitHub twice. Same typo.
+
+You run `git status -sb` and see this in a practice repository.
+
+```text
+## fix-intro...origin/fix-intro [ahead 1]
+ M notes.md
+```
+
+Would you push now? Decide what you know about that one commit first.
+
+<details>
+<summary>Find the sentence</summary>
+
+The branch is one commit ahead of your local record of the remote branch. The space before `M` means there’s also an unstaged edit. Either one could contain the correction.
+
+1. Run `git diff -- notes.md`. If the corrected sentence appears as a new line here, pushing alone will leave that edit on your computer.
+2. Check `git show HEAD -- notes.md` to see what the latest commit changed in that file.
+3. If the fix is still unstaged, stage the intended edit, check `git diff --staged`, then commit. Review all outgoing commits before pushing your own branch.
+
+</details>
 
 ## Where people get confused
 
-Saving and committing both preserve something, but they preserve different things. A saved working file is not automatically a historical checkpoint. A commit also does not automatically publish local work.
+Your partner may be reading `main`. Even after a successful push to `fix-intro`, they need to select that branch to see the change. If you committed in GitHub’s web editor, start by checking which branch received the commit.
 
 ## Read and try
 
