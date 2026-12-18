@@ -6,9 +6,16 @@ That’s one scene from [Rack 7](chapters/README.md#rack-7), a fictional walkthr
 
 ## Start here
 
-New to GitHub? Read the [beginner guide](docs/beginner-start-here.md), make one [browser edit](practice/hands-on-challenges/01-browser-edit.md), then answer the [beginner checks](practice/beginner-checks.md). You finish this first session when you can locate the committed change and explain where it was saved.
+Pick a question you’d actually ask while working.
 
-Already studying? Use the [objective checklist](docs/exam-outline.md) to choose a weak topic, read its chapter, and complete one related exercise. The official outline defines exam scope; detailed Git recovery and data-center simulations are optional supporting practice.
+- **[I saved it. Why do you still see the old line?](chapters/01-git-basics.md#worked-example)** Read two lines of Git output and decide whether pushing will fix it.
+- **[Did my branch delete the schedule?](labs/15-compare-branches.md)** Try the same comparison with two dots and three. Then merge in a disposable folder to see who still has a meeting on Thursday.
+- **[Can I trust this quiz command?](chapters/04-modern-development.md#worked-example)** Check a suggested flag and deliberately miss a question to test the retry score.
+- **[Why can’t either teammate push?](chapters/06-security-administration.md#worked-example)** Two people report the same problem. Only one needs a different way to access the repository.
+
+For your first edit, start with the [beginner guide](docs/beginner-start-here.md), make a [browser edit](practice/hands-on-challenges/01-browser-edit.md), then try the [beginner checks](practice/beginner-checks.md).
+
+Studying for the exam? Pick a weak topic from the [objective checklist](docs/exam-outline.md). The branch comparison lab, Git recovery exercises and data-center simulations are optional practice.
 
 ## Table of contents
 
